@@ -207,7 +207,9 @@ async function loadManual(nowIso: string): Promise<DutyRecord[]> {
 }
 
 async function main() {
-  const now = new Date();
+  // Tests sur pages modèles : date figée (--now), sinon les modèles datés sortent de la fenêtre de conservation.
+  const nowIdx = args.indexOf('--now');
+  const now = FIXTURES && nowIdx >= 0 ? new Date(args[nowIdx + 1]) : new Date();
   const nowIso = now.toISOString();
   const today = moroccoDate(now);
   log(`date du jour (Maroc) : ${today}${DRY ? ' — simulation, rien n’est écrit' : ''}`);
@@ -228,7 +230,7 @@ async function main() {
   // ---- Source : annuaire-gratuit.ma
   for (const city of CITIES) {
     const url = listingUrl(city.id);
-    const run: SourceRunStatus = { sourceId: ANNUAIRE_ID, sourceName: ANNUAIRE_NAME, city: city.id, url, ok: false, pageDate: null, count: 0, error: null, checkedAt: new Date().toISOString() };
+    const run: SourceRunStatus = { sourceId: ANNUAIRE_ID, sourceName: ANNUAIRE_NAME, city: city.id, url, ok: false, pageDate: null, count: 0, error: null, checkedAt: nowIso };
     runs.push(run);
     let page;
     try {
@@ -306,7 +308,7 @@ async function main() {
   }
   for (const city of CITIES) {
     for (const url of [guideWeekUrl(city.id), guideWeekUrl(city.id, nextMonday(today))]) {
-      const run: SourceRunStatus = { sourceId: GUIDE_ID, sourceName: GUIDE_NAME, city: city.id, url, ok: false, pageDate: null, count: 0, error: null, checkedAt: new Date().toISOString() };
+      const run: SourceRunStatus = { sourceId: GUIDE_ID, sourceName: GUIDE_NAME, city: city.id, url, ok: false, pageDate: null, count: 0, error: null, checkedAt: nowIso };
       runs.push(run);
       let week;
       try {

@@ -7,14 +7,13 @@ import { tmpdir } from 'node:os';
 import path from 'node:path';
 import type { CollectorStatus, DutySnapshot } from '../src/shared/types.ts';
 import { buildResults } from '../src/shared/search.ts';
-import { moroccoDate } from '../src/shared/dates.ts';
 
 const ROOT = path.resolve(path.dirname(new URL(import.meta.url).pathname), '..');
 
-function runCollector(out: string, manual: string) {
+function runCollector(out: string, manual: string, now = '2026-10-13T11:00:00Z') {
   const r = spawnSync(process.execPath, [
     '--experimental-strip-types', '--no-warnings', path.join(ROOT, 'scripts/collect.ts'),
-    '--fixtures', path.join(ROOT, 'tests/fixtures'), '--out', out, '--manual', manual,
+    '--fixtures', path.join(ROOT, 'tests/fixtures'), '--out', out, '--manual', manual, '--now', now,
   ], { encoding: 'utf8' });
   assert.equal(r.status, 0, r.stderr + r.stdout);
   return r.stdout;
@@ -41,7 +40,7 @@ test('collecteur : fichiers produits, statuts, aucune donnée inventée', () => 
   assert.equal(anouar.phone, null);
   assert.equal(anouar.dutyType, 'day');
   // La liste n'est un signal de confirmation que si la collecte a lieu le jour annoncé par la page
-  const expected = moroccoDate() === '2026-10-13' ? 'confirmed' : 'to_confirm';
+  const expected = 'confirmed'; // collecte simulée le 13/10/2026 (--now)
   assert.equal(anouar.verificationStatus, expected);
   // Labchir : historique daté de la fiche → confirmée quel que soit le jour de collecte
   assert.equal(labchir.verificationStatus, 'confirmed');
