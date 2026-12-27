@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-27T15:52:29.950Z",
+ "generatedAt": "2026-12-27T15:55:51.165Z",
  "todayMorocco": "2026-12-27",
  "dates": [
   "2026-10-28",
@@ -42,7 +42,14 @@
   "2026-12-04",
   "2026-12-05",
   "2026-12-06",
-  "2026-12-27"
+  "2026-12-27",
+  "2026-12-28",
+  "2026-12-29",
+  "2026-12-30",
+  "2026-12-31",
+  "2027-01-01",
+  "2027-01-02",
+  "2027-01-03"
  ],
  "runs": [
   {
@@ -54,7 +61,7 @@
    "pageDate": "2026-12-27",
    "count": 10,
    "error": null,
-   "checkedAt": "2026-12-27T15:52:29.950Z"
+   "checkedAt": "2026-12-27T15:55:51.165Z"
   },
   {
    "sourceId": "annuaire-gratuit",
@@ -65,7 +72,7 @@
    "pageDate": "2026-12-27",
    "count": 11,
    "error": null,
-   "checkedAt": "2026-12-27T15:52:29.950Z"
+   "checkedAt": "2026-12-27T15:55:51.165Z"
   },
   {
    "sourceId": "annuaire-gratuit",
@@ -76,73 +83,73 @@
    "pageDate": "2026-12-27",
    "count": 5,
    "error": null,
-   "checkedAt": "2026-12-27T15:52:29.950Z"
+   "checkedAt": "2026-12-27T15:55:51.165Z"
   },
   {
    "sourceId": "guidepharmacies",
    "sourceName": "guidepharmacies.ma",
    "city": "rabat",
    "url": "https://www.guidepharmacies.ma/pharmacies-de-garde/rabat.html",
-   "ok": false,
-   "pageDate": null,
-   "count": 0,
-   "error": "Planning illisible : la structure de la page a peut-être changé.",
-   "checkedAt": "2026-12-27T15:52:29.950Z"
+   "ok": true,
+   "pageDate": "2026-12-21",
+   "count": 10,
+   "error": null,
+   "checkedAt": "2026-12-27T15:55:51.165Z"
   },
   {
    "sourceId": "guidepharmacies",
    "sourceName": "guidepharmacies.ma",
    "city": "rabat",
    "url": "https://www.guidepharmacies.ma/pharmacies-de-garde/rabat.html?date=2026-12-28",
-   "ok": false,
-   "pageDate": null,
-   "count": 0,
-   "error": "Planning illisible : la structure de la page a peut-être changé.",
-   "checkedAt": "2026-12-27T15:52:29.950Z"
+   "ok": true,
+   "pageDate": "2026-12-28",
+   "count": 56,
+   "error": null,
+   "checkedAt": "2026-12-27T15:55:51.165Z"
   },
   {
    "sourceId": "guidepharmacies",
    "sourceName": "guidepharmacies.ma",
    "city": "sale",
    "url": "https://www.guidepharmacies.ma/pharmacies-de-garde/sale.html",
-   "ok": false,
-   "pageDate": null,
-   "count": 0,
-   "error": "Planning illisible : la structure de la page a peut-être changé.",
-   "checkedAt": "2026-12-27T15:52:29.950Z"
+   "ok": true,
+   "pageDate": "2026-12-21",
+   "count": 11,
+   "error": null,
+   "checkedAt": "2026-12-27T15:55:51.165Z"
   },
   {
    "sourceId": "guidepharmacies",
    "sourceName": "guidepharmacies.ma",
    "city": "sale",
    "url": "https://www.guidepharmacies.ma/pharmacies-de-garde/sale.html?date=2026-12-28",
-   "ok": false,
-   "pageDate": null,
-   "count": 0,
-   "error": "Planning illisible : la structure de la page a peut-être changé.",
-   "checkedAt": "2026-12-27T15:52:29.950Z"
+   "ok": true,
+   "pageDate": "2026-12-28",
+   "count": 58,
+   "error": null,
+   "checkedAt": "2026-12-27T15:55:51.165Z"
   },
   {
    "sourceId": "guidepharmacies",
    "sourceName": "guidepharmacies.ma",
    "city": "temara",
    "url": "https://www.guidepharmacies.ma/pharmacies-de-garde/temara.html",
-   "ok": false,
-   "pageDate": null,
-   "count": 0,
-   "error": "Planning illisible : la structure de la page a peut-être changé.",
-   "checkedAt": "2026-12-27T15:52:29.950Z"
+   "ok": true,
+   "pageDate": "2026-12-21",
+   "count": 5,
+   "error": null,
+   "checkedAt": "2026-12-27T15:55:51.165Z"
   },
   {
    "sourceId": "guidepharmacies",
    "sourceName": "guidepharmacies.ma",
    "city": "temara",
    "url": "https://www.guidepharmacies.ma/pharmacies-de-garde/temara.html?date=2026-12-28",
-   "ok": false,
-   "pageDate": null,
-   "count": 0,
-   "error": "Planning illisible : la structure de la page a peut-être changé.",
-   "checkedAt": "2026-12-27T15:52:29.950Z"
+   "ok": true,
+   "pageDate": "2026-12-28",
+   "count": 37,
+   "error": null,
+   "checkedAt": "2026-12-27T15:55:51.165Z"
   }
  ],
  "connectors": [

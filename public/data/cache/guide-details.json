@@ -2573,5 +2573,60 @@
   "address": "Safaa 3 N°1 Hssain",
   "phone": "+212537829760",
   "at": "2026-11-27T22:38:17.566Z"
+ },
+ "rabat|pharmacie dahab": {
+  "address": "72 Avenue Haj Hassan",
+  "phone": "+212537697917",
+  "at": "2026-12-27T15:55:58.912Z"
+ },
+ "rabat|pharmacie fatima zahraa": {
+  "address": "Bloc 5 n 814 hay linbiat jbl raissi",
+  "phone": "+212537758973",
+  "at": "2026-12-27T15:56:02.379Z"
+ },
+ "rabat|pharmacie galien": {
+  "address": "Angle Bd Med Belhassan el Ouazzani et Rue Sanhaja",
+  "phone": "+212537759747",
+  "at": "2026-12-27T15:56:05.098Z"
+ },
+ "rabat|pharmacie zahwa": {
+  "address": "14 Avenue Tadla Aviation",
+  "phone": "+212537751019",
+  "at": "2026-12-27T15:56:07.976Z"
+ },
+ "sale|pharmacie essania": {
+  "address": "Rue 15, N°79 Hay Nasr Sidi Moussa",
+  "phone": "+212537885759",
+  "at": "2026-12-27T15:56:14.152Z"
+ },
+ "sale|pharmacie aicha": {
+  "address": "Lot Said Hajji Route de Kénitra, A côté de l'école Salsabil",
+  "phone": "+212537878079",
+  "at": "2026-12-27T15:56:16.821Z"
+ },
+ "temara|pharmacie al hilal": {
+  "address": "Avenue tarik ibn ziad (route al fourate), Résidence al khaizourane 4 commerce 16",
+  "phone": "+212537403088",
+  "at": "2026-12-27T15:56:21.611Z"
+ },
+ "temara|pharmacie 15 novembre": {
+  "address": "Résidence Soufia ,N4 Avenue Mohamed 5",
+  "phone": "+212537415999",
+  "at": "2026-12-27T15:56:23.264Z"
+ },
+ "temara|pharmacie oum aicha": {
+  "address": "Ensemble Immo. Al Khaizourane II Imm S N°3, Prés de l'école La Fraternelle",
+  "phone": "+212537611884",
+  "at": "2026-12-27T15:56:26.004Z"
+ },
+ "temara|pharmacie dakar": {
+  "address": "68 Avenue Tarik Ibn Ziad Hay Nasr,, Amical Al Moustaqbal",
+  "phone": "+212537643855",
+  "at": "2026-12-27T15:56:29.177Z"
+ },
+ "temara|pharmacie jorio": {
+  "address": "1319, Im B, Lot Al Wifak",
+  "phone": "+212537616589",
+  "at": "2026-12-27T15:56:32.108Z"
  }
 }
