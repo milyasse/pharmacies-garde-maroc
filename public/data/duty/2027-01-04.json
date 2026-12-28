@@ -1,0 +1,864 @@
+{
+ "date": "2027-01-04",
+ "generatedAt": "2026-12-28T05:58:36.053Z",
+ "records": [
+  {
+   "id": "rabat-masbah-kabir",
+   "name": "Pharmacie Al Masbah Al Kabir",
+   "address": "Avenue Chbanat 9 Rue Ibn Taimia, En Face De La Cimetiere C.Y.M",
+   "city": "rabat",
+   "district": "Yacoub El Mansour",
+   "latitude": 33.9862446,
+   "longitude": -6.88759,
+   "coordinatesSource": "source",
+   "phone": "+212537290673",
+   "dutyDate": "2027-01-04",
+   "dutyType": "day",
+   "dutyLabel": "Yacoub El Mansour (9h à 00h00)",
+   "hoursText": "9h-24h",
+   "dutyStartDate": "2027-01-04",
+   "dutyEndDate": "2027-01-04",
+   "sources": [
+    {
+     "sourceId": "guidepharmacies",
+     "sourceName": "guidepharmacies.ma",
+     "sourceUrl": "https://www.guidepharmacies.ma/pharmacies-de-garde/rabat/pharmacie-al-masbah-al-kabir-00h.html",
+     "listingUrl": "https://www.guidepharmacies.ma/pharmacies-de-garde/rabat.html?date=2027-01-04",
+     "sourcePublishedAt": "2027-01-04",
+     "lastCheckedAt": "2026-12-28T05:58:36.053Z",
+     "historyMatch": {
+      "start": "2027-01-04",
+      "end": "2027-01-04",
+      "label": "Planning hebdomadaire publié"
+     },
+     "dutyType": "day",
+     "dutyLabel": "Yacoub El Mansour (9h à 00h00)"
+    }
+   ],
+   "verificationStatus": "confirmed",
+   "confidenceLevel": "low",
+   "notes": [
+    "Planning publié à l’avance : à revérifier le jour même."
+   ]
+  },
+  {
+   "id": "rabat-bin-ouidane",
+   "name": "Pharmacie Bin El Ouidane",
+   "address": "Angle Av Bin El Ouidane Rue El Gansra Agdal",
+   "city": "rabat",
+   "district": "Agdal",
+   "latitude": 34.0066296,
+   "longitude": -6.8530181,
+   "coordinatesSource": "source",
+   "phone": "+212537772478",
+   "dutyDate": "2027-01-04",
+   "dutyType": "continuous",
+   "dutyLabel": "Agdal 24h/24h",
+   "hoursText": "24h/24",
+   "dutyStartDate": "2027-01-04",
+   "dutyEndDate": "2027-01-05",
+   "sources": [
+    {
+     "sourceId": "guidepharmacies",
+     "sourceName": "guidepharmacies.ma",
+     "sourceUrl": "https://www.guidepharmacies.ma/pharmacies-de-garde/rabat/pharmacie-bin-el-ouidane.html",
+     "listingUrl": "https://www.guidepharmacies.ma/pharmacies-de-garde/rabat.html?date=2027-01-04",
+     "sourcePublishedAt": "2027-01-04",
+     "lastCheckedAt": "2026-12-28T05:58:36.053Z",
+     "historyMatch": {
+      "start": "2027-01-04",
+      "end": "2027-01-05",
+      "label": "Planning hebdomadaire publié"
+     },
+     "dutyType": "continuous",
+     "dutyLabel": "Agdal 24h/24h"
+    }
+   ],
+   "verificationStatus": "confirmed",
+   "confidenceLevel": "low",
+   "notes": [
+    "Planning publié à l’avance : à revérifier le jour même."
+   ]
+  },
+  {
+   "id": "rabat-chems",
+   "name": "Pharmacie Chems",
+   "address": "Akkari – Diour Al Phosphate",
+   "city": "rabat",
+   "district": "Akkari-Ocean-Orangers",
+   "latitude": 34.003815,
+   "longitude": -6.8517757,
+   "coordinatesSource": "source",
+   "phone": "+212632322026",
+   "dutyDate": "2027-01-04",
+   "dutyType": "day",
+   "dutyLabel": "Akkari-Ocean-Orangers (9h à 00h00)",
+   "hoursText": "9h-24h",
+   "dutyStartDate": "2027-01-04",
+   "dutyEndDate": "2027-01-04",
+   "sources": [
+    {
+     "sourceId": "guidepharmacies",
+     "sourceName": "guidepharmacies.ma",
+     "sourceUrl": "https://www.guidepharmacies.ma/pharmacies-de-garde/rabat/pharmacie-chems-24h.html",
+     "listingUrl": "https://www.guidepharmacies.ma/pharmacies-de-garde/rabat.html?date=2027-01-04",
+     "sourcePublishedAt": "2027-01-04",
+     "lastCheckedAt": "2026-12-28T05:58:36.053Z",
+     "historyMatch": {
+      "start": "2027-01-04",
+      "end": "2027-01-04",
+      "label": "Planning hebdomadaire publié"
+     },
+     "dutyType": "day",
+     "dutyLabel": "Akkari-Ocean-Orangers (9h à 00h00)"
+    }
+   ],
+   "verificationStatus": "confirmed",
+   "confidenceLevel": "low",
+   "notes": [
+    "Planning publié à l’avance : à revérifier le jour même."
+   ]
+  },
+  {
+   "id": "rabat-hay-chabab",
+   "name": "Pharmacie Hay Chabab",
+   "address": "Bloc 18 appt 2 Hay Chabab Avenue Annour C.Y.M",
+   "city": "rabat",
+   "district": "Yacoub El Mansour",
+   "latitude": 33.9957197,
+   "longitude": -6.8657472,
+   "coordinatesSource": "source",
+   "phone": "+212537692902",
+   "dutyDate": "2027-01-04",
+   "dutyType": "continuous",
+   "dutyLabel": "Yacoub El Mansour (24h/24h)",
+   "hoursText": "24h/24",
+   "dutyStartDate": "2027-01-04",
+   "dutyEndDate": "2027-01-05",
+   "sources": [
+    {
+     "sourceId": "guidepharmacies",
+     "sourceName": "guidepharmacies.ma",
+     "sourceUrl": "https://www.guidepharmacies.ma/pharmacies-de-garde/rabat/pharmacie-hay-chabab-24h.html",
+     "listingUrl": "https://www.guidepharmacies.ma/pharmacies-de-garde/rabat.html?date=2027-01-04",
+     "sourcePublishedAt": "2027-01-04",
+     "lastCheckedAt": "2026-12-28T05:58:36.053Z",
+     "historyMatch": {
+      "start": "2027-01-04",
+      "end": "2027-01-05",
+      "label": "Planning hebdomadaire publié"
+     },
+     "dutyType": "continuous",
+     "dutyLabel": "Yacoub El Mansour (24h/24h)"
+    }
+   ],
+   "verificationStatus": "confirmed",
+   "confidenceLevel": "low",
+   "notes": [
+    "Planning publié à l’avance : à revérifier le jour même."
+   ]
+  },
+  {
+   "id": "rabat-hay-fath",
+   "name": "Pharmacie Hay El Fath",
+   "address": "Imm 30 terminus des bus a Hay el fath, La fin du Boulevard Al Massira C.Y.M, Tél / WhatsApp: 0703 01 02 03",
+   "city": "rabat",
+   "district": "Yacoub El Mansour",
+   "latitude": 33.9647906,
+   "longitude": -6.9037928,
+   "coordinatesSource": "source",
+   "phone": "+212703010203",
+   "dutyDate": "2027-01-04",
+   "dutyType": "day",
+   "dutyLabel": "Yacoub El Mansour (9h à 00h00)",
+   "hoursText": "9h-24h",
+   "dutyStartDate": "2027-01-04",
+   "dutyEndDate": "2027-01-04",
+   "sources": [
+    {
+     "sourceId": "guidepharmacies",
+     "sourceName": "guidepharmacies.ma",
+     "sourceUrl": "https://www.guidepharmacies.ma/pharmacies-de-garde/rabat/pharmacie-hay-el-fath-00h.html",
+     "listingUrl": "https://www.guidepharmacies.ma/pharmacies-de-garde/rabat.html?date=2027-01-04",
+     "sourcePublishedAt": "2027-01-04",
+     "lastCheckedAt": "2026-12-28T05:58:36.053Z",
+     "historyMatch": {
+      "start": "2027-01-04",
+      "end": "2027-01-04",
+      "label": "Planning hebdomadaire publié"
+     },
+     "dutyType": "day",
+     "dutyLabel": "Yacoub El Mansour (9h à 00h00)"
+    }
+   ],
+   "verificationStatus": "confirmed",
+   "confidenceLevel": "low",
+   "notes": [
+    "Planning publié à l’avance : à revérifier le jour même."
+   ]
+  },
+  {
+   "id": "rabat-rosee",
+   "name": "Pharmacie La Rosee",
+   "address": "Hay Nahda 2 N° 188 Extension 3 En Face Mawazine",
+   "city": "rabat",
+   "district": "Takadoum & Souissi",
+   "latitude": 33.988,
+   "longitude": -6.818,
+   "coordinatesSource": "district",
+   "phone": "+212537639266",
+   "dutyDate": "2027-01-04",
+   "dutyType": "continuous",
+   "dutyLabel": "Takadoum & Souissi (24h/24h)",
+   "hoursText": "24h/24",
+   "dutyStartDate": "2027-01-04",
+   "dutyEndDate": "2027-01-05",
+   "sources": [
+    {
+     "sourceId": "guidepharmacies",
+     "sourceName": "guidepharmacies.ma",
+     "sourceUrl": "https://www.guidepharmacies.ma/pharmacies-de-garde/rabat/pharmacie-la-rosee.html",
+     "listingUrl": "https://www.guidepharmacies.ma/pharmacies-de-garde/rabat.html?date=2027-01-04",
+     "sourcePublishedAt": "2027-01-04",
+     "lastCheckedAt": "2026-12-28T05:58:36.053Z",
+     "historyMatch": {
+      "start": "2027-01-04",
+      "end": "2027-01-05",
+      "label": "Planning hebdomadaire publié"
+     },
+     "dutyType": "continuous",
+     "dutyLabel": "Takadoum & Souissi (24h/24h)"
+    }
+   ],
+   "verificationStatus": "confirmed",
+   "confidenceLevel": "low",
+   "notes": [
+    "Planning publié à l’avance : à revérifier le jour même."
+   ]
+  },
+  {
+   "id": "rabat-mosquee-karrakchou",
+   "name": "Pharmacie Mosquee Karrakchou",
+   "address": "Rue Sidi Mohamed (A coté Mosquée Karrakchou)",
+   "city": "rabat",
+   "district": "Hay Riad",
+   "latitude": 33.95688,
+   "longitude": -6.877675,
+   "coordinatesSource": "district",
+   "phone": "+212537759515",
+   "dutyDate": "2027-01-04",
+   "dutyType": "continuous",
+   "dutyLabel": "Hay Riad 24h/24h",
+   "hoursText": "24h/24",
+   "dutyStartDate": "2027-01-04",
+   "dutyEndDate": "2027-01-05",
+   "sources": [
+    {
+     "sourceId": "guidepharmacies",
+     "sourceName": "guidepharmacies.ma",
+     "sourceUrl": "https://www.guidepharmacies.ma/pharmacies-de-garde/rabat/pharmacie-mosquee-karrakchou.html",
+     "listingUrl": "https://www.guidepharmacies.ma/pharmacies-de-garde/rabat.html?date=2027-01-04",
+     "sourcePublishedAt": "2027-01-04",
+     "lastCheckedAt": "2026-12-28T05:58:36.053Z",
+     "historyMatch": {
+      "start": "2027-01-04",
+      "end": "2027-01-05",
+      "label": "Planning hebdomadaire publié"
+     },
+     "dutyType": "continuous",
+     "dutyLabel": "Hay Riad 24h/24h"
+    }
+   ],
+   "verificationStatus": "confirmed",
+   "confidenceLevel": "low",
+   "notes": [
+    "Planning publié à l’avance : à revérifier le jour même."
+   ]
+  },
+  {
+   "id": "rabat-sawmaat-hassan",
+   "name": "Pharmacie Sawmaat Hassan",
+   "address": "1 Rue Riad — Hassan",
+   "city": "rabat",
+   "district": "Centre Ville",
+   "latitude": 34.022638,
+   "longitude": -6.821484,
+   "coordinatesSource": "district",
+   "phone": "+212537720250",
+   "dutyDate": "2027-01-04",
+   "dutyType": "day",
+   "dutyLabel": "Centre Ville (9h à 00h00)",
+   "hoursText": "9h-24h",
+   "dutyStartDate": "2027-01-04",
+   "dutyEndDate": "2027-01-04",
+   "sources": [
+    {
+     "sourceId": "guidepharmacies",
+     "sourceName": "guidepharmacies.ma",
+     "sourceUrl": "https://www.guidepharmacies.ma/pharmacies-de-garde/rabat/pharmacie-sawmaat-hassan-00h.html",
+     "listingUrl": "https://www.guidepharmacies.ma/pharmacies-de-garde/rabat.html?date=2027-01-04",
+     "sourcePublishedAt": "2027-01-04",
+     "lastCheckedAt": "2026-12-28T05:58:36.053Z",
+     "historyMatch": {
+      "start": "2027-01-04",
+      "end": "2027-01-04",
+      "label": "Planning hebdomadaire publié"
+     },
+     "dutyType": "day",
+     "dutyLabel": "Centre Ville (9h à 00h00)"
+    }
+   ],
+   "verificationStatus": "confirmed",
+   "confidenceLevel": "low",
+   "notes": [
+    "Planning publié à l’avance : à revérifier le jour même."
+   ]
+  },
+  {
+   "id": "sale-hanane",
+   "name": "Pharmacie Al Hanane",
+   "address": "Imm 2 Résidence Idriss II - Bettana",
+   "city": "sale",
+   "district": "Bettana",
+   "latitude": 34.0309216,
+   "longitude": -6.7990198,
+   "coordinatesSource": "source",
+   "phone": "+212537801585",
+   "dutyDate": "2027-01-04",
+   "dutyType": "day",
+   "dutyLabel": "Bettana (9h à 00h00)",
+   "hoursText": "9h-24h",
+   "dutyStartDate": "2027-01-04",
+   "dutyEndDate": "2027-01-04",
+   "sources": [
+    {
+     "sourceId": "guidepharmacies",
+     "sourceName": "guidepharmacies.ma",
+     "sourceUrl": "https://www.guidepharmacies.ma/pharmacies-de-garde/sale/pharmacie-al-hanane.html",
+     "listingUrl": "https://www.guidepharmacies.ma/pharmacies-de-garde/sale.html?date=2027-01-04",
+     "sourcePublishedAt": "2027-01-04",
+     "lastCheckedAt": "2026-12-28T05:58:36.053Z",
+     "historyMatch": {
+      "start": "2027-01-04",
+      "end": "2027-01-04",
+      "label": "Planning hebdomadaire publié"
+     },
+     "dutyType": "day",
+     "dutyLabel": "Bettana (9h à 00h00)"
+    }
+   ],
+   "verificationStatus": "confirmed",
+   "confidenceLevel": "low",
+   "notes": [
+    "Planning publié à l’avance : à revérifier le jour même."
+   ]
+  },
+  {
+   "id": "sale-mohit",
+   "name": "Pharmacie Al Mohit",
+   "address": "Lot Said Hajji n°1432 Mag N°2, Route de Kénitra",
+   "city": "sale",
+   "district": "Salé Medina & Sidi Moussa & Hay Chamou",
+   "latitude": 34.0515706,
+   "longitude": -6.8125429,
+   "coordinatesSource": "source",
+   "phone": "+212537878796",
+   "dutyDate": "2027-01-04",
+   "dutyType": "continuous",
+   "dutyLabel": "Salé Medina & Sidi Moussa & Hay Chamou 24h/24h",
+   "hoursText": "24h/24",
+   "dutyStartDate": "2027-01-04",
+   "dutyEndDate": "2027-01-05",
+   "sources": [
+    {
+     "sourceId": "guidepharmacies",
+     "sourceName": "guidepharmacies.ma",
+     "sourceUrl": "https://www.guidepharmacies.ma/pharmacies-de-garde/sale/pharmacie-al-mohit-24h.html",
+     "listingUrl": "https://www.guidepharmacies.ma/pharmacies-de-garde/sale.html?date=2027-01-04",
+     "sourcePublishedAt": "2027-01-04",
+     "lastCheckedAt": "2026-12-28T05:58:36.053Z",
+     "historyMatch": {
+      "start": "2027-01-04",
+      "end": "2027-01-05",
+      "label": "Planning hebdomadaire publié"
+     },
+     "dutyType": "continuous",
+     "dutyLabel": "Salé Medina & Sidi Moussa & Hay Chamou 24h/24h"
+    }
+   ],
+   "verificationStatus": "confirmed",
+   "confidenceLevel": "low",
+   "notes": [
+    "Planning publié à l’avance : à revérifier le jour même."
+   ]
+  },
+  {
+   "id": "sale-atlas-kabir",
+   "name": "Pharmacie Atlas Al Kabir",
+   "address": "Av Atlas Al Kabir N°449 Sect 2, A côté mosquée Ben Said",
+   "city": "sale",
+   "district": "Hay Essalam",
+   "latitude": 34.0393672,
+   "longitude": -6.7941109,
+   "coordinatesSource": "source",
+   "phone": "+212537806666",
+   "dutyDate": "2027-01-04",
+   "dutyType": "continuous",
+   "dutyLabel": "Hay Essalam 24h/24h",
+   "hoursText": "24h/24",
+   "dutyStartDate": "2027-01-04",
+   "dutyEndDate": "2027-01-05",
+   "sources": [
+    {
+     "sourceId": "guidepharmacies",
+     "sourceName": "guidepharmacies.ma",
+     "sourceUrl": "https://www.guidepharmacies.ma/pharmacies-de-garde/sale/pharmacie-atlas-al-kabir.html",
+     "listingUrl": "https://www.guidepharmacies.ma/pharmacies-de-garde/sale.html?date=2027-01-04",
+     "sourcePublishedAt": "2027-01-04",
+     "lastCheckedAt": "2026-12-28T05:58:36.053Z",
+     "historyMatch": {
+      "start": "2027-01-04",
+      "end": "2027-01-05",
+      "label": "Planning hebdomadaire publié"
+     },
+     "dutyType": "continuous",
+     "dutyLabel": "Hay Essalam 24h/24h"
+    }
+   ],
+   "verificationStatus": "confirmed",
+   "confidenceLevel": "low",
+   "notes": [
+    "Planning publié à l’avance : à revérifier le jour même."
+   ]
+  },
+  {
+   "id": "sale-bayti",
+   "name": "Pharmacie Bayti",
+   "address": "Av Mohamed V G28 Mag N°1.28 Bayti 2",
+   "city": "sale",
+   "district": "Sala El Jadida",
+   "latitude": 33.9943675,
+   "longitude": -6.7289503,
+   "coordinatesSource": "source",
+   "phone": "+212537533359",
+   "dutyDate": "2027-01-04",
+   "dutyType": "day",
+   "dutyLabel": "Sala El Jadida (9h à 00h00)",
+   "hoursText": "9h-24h",
+   "dutyStartDate": "2027-01-04",
+   "dutyEndDate": "2027-01-04",
+   "sources": [
+    {
+     "sourceId": "guidepharmacies",
+     "sourceName": "guidepharmacies.ma",
+     "sourceUrl": "https://www.guidepharmacies.ma/pharmacies-de-garde/sale/pharmacie-bayti-00h.html",
+     "listingUrl": "https://www.guidepharmacies.ma/pharmacies-de-garde/sale.html?date=2027-01-04",
+     "sourcePublishedAt": "2027-01-04",
+     "lastCheckedAt": "2026-12-28T05:58:36.053Z",
+     "historyMatch": {
+      "start": "2027-01-04",
+      "end": "2027-01-04",
+      "label": "Planning hebdomadaire publié"
+     },
+     "dutyType": "day",
+     "dutyLabel": "Sala El Jadida (9h à 00h00)"
+    }
+   ],
+   "verificationStatus": "confirmed",
+   "confidenceLevel": "low",
+   "notes": [
+    "Planning publié à l’avance : à revérifier le jour même."
+   ]
+  },
+  {
+   "id": "sale-bouchouk",
+   "name": "Pharmacie Bouchouk",
+   "address": "Lotissement Bouchouk Residence Salaheddine",
+   "city": "sale",
+   "district": "Al Mohit Abouab Sala",
+   "latitude": 34.0815591,
+   "longitude": -6.788213,
+   "coordinatesSource": "source",
+   "phone": "+212537846691",
+   "dutyDate": "2027-01-04",
+   "dutyType": "continuous",
+   "dutyLabel": "Al Mohit Abouab Sala 24h/24h",
+   "hoursText": "24h/24",
+   "dutyStartDate": "2027-01-04",
+   "dutyEndDate": "2027-01-05",
+   "sources": [
+    {
+     "sourceId": "guidepharmacies",
+     "sourceName": "guidepharmacies.ma",
+     "sourceUrl": "https://www.guidepharmacies.ma/pharmacies-de-garde/sale/pharmacie-bouchouk.html",
+     "listingUrl": "https://www.guidepharmacies.ma/pharmacies-de-garde/sale.html?date=2027-01-04",
+     "sourcePublishedAt": "2027-01-04",
+     "lastCheckedAt": "2026-12-28T05:58:36.053Z",
+     "historyMatch": {
+      "start": "2027-01-04",
+      "end": "2027-01-05",
+      "label": "Planning hebdomadaire publié"
+     },
+     "dutyType": "continuous",
+     "dutyLabel": "Al Mohit Abouab Sala 24h/24h"
+    }
+   ],
+   "verificationStatus": "confirmed",
+   "confidenceLevel": "low",
+   "notes": [
+    "Planning publié à l’avance : à revérifier le jour même."
+   ]
+  },
+  {
+   "id": "sale-dar-yousr",
+   "name": "Pharmacie Dar El Yousr",
+   "address": "تجزئة سيدي عبد الله رقم 1028 لعيايدة",
+   "city": "sale",
+   "district": "El Mazza Sidi Abdellah",
+   "latitude": 34.0759448,
+   "longitude": -6.7635857,
+   "coordinatesSource": "source",
+   "phone": "+212537870184",
+   "dutyDate": "2027-01-04",
+   "dutyType": "continuous",
+   "dutyLabel": "El Mazza Sidi Abdellah 24h/24h",
+   "hoursText": "24h/24",
+   "dutyStartDate": "2027-01-04",
+   "dutyEndDate": "2027-01-05",
+   "sources": [
+    {
+     "sourceId": "guidepharmacies",
+     "sourceName": "guidepharmacies.ma",
+     "sourceUrl": "https://www.guidepharmacies.ma/pharmacies-de-garde/sale/pharmacie-dar-el-yousr.html",
+     "listingUrl": "https://www.guidepharmacies.ma/pharmacies-de-garde/sale.html?date=2027-01-04",
+     "sourcePublishedAt": "2027-01-04",
+     "lastCheckedAt": "2026-12-28T05:58:36.053Z",
+     "historyMatch": {
+      "start": "2027-01-04",
+      "end": "2027-01-05",
+      "label": "Planning hebdomadaire publié"
+     },
+     "dutyType": "continuous",
+     "dutyLabel": "El Mazza Sidi Abdellah 24h/24h"
+    }
+   ],
+   "verificationStatus": "confirmed",
+   "confidenceLevel": "low",
+   "notes": [
+    "Planning publié à l’avance : à revérifier le jour même."
+   ]
+  },
+  {
+   "id": "sale-dyar",
+   "name": "Pharmacie Dyar",
+   "address": "9 Avenue Mohamed V",
+   "city": "sale",
+   "district": "Tabriquet",
+   "latitude": 34.0413391,
+   "longitude": -6.8145338,
+   "coordinatesSource": "source",
+   "phone": "+212537860301",
+   "dutyDate": "2027-01-04",
+   "dutyType": "continuous",
+   "dutyLabel": "Tabriquet 24h/24h",
+   "hoursText": "24h/24",
+   "dutyStartDate": "2027-01-04",
+   "dutyEndDate": "2027-01-05",
+   "sources": [
+    {
+     "sourceId": "guidepharmacies",
+     "sourceName": "guidepharmacies.ma",
+     "sourceUrl": "https://www.guidepharmacies.ma/pharmacies-de-garde/sale/pharmacie-dyar.html",
+     "listingUrl": "https://www.guidepharmacies.ma/pharmacies-de-garde/sale.html?date=2027-01-04",
+     "sourcePublishedAt": "2027-01-04",
+     "lastCheckedAt": "2026-12-28T05:58:36.053Z",
+     "historyMatch": {
+      "start": "2027-01-04",
+      "end": "2027-01-05",
+      "label": "Planning hebdomadaire publié"
+     },
+     "dutyType": "continuous",
+     "dutyLabel": "Tabriquet 24h/24h"
+    }
+   ],
+   "verificationStatus": "confirmed",
+   "confidenceLevel": "low",
+   "notes": [
+    "Planning publié à l’avance : à revérifier le jour même."
+   ]
+  },
+  {
+   "id": "sale-machaallah",
+   "name": "Pharmacie Machaallah",
+   "address": "Rue Fkih Bensaleh N°1229 Hay Linbiat",
+   "city": "sale",
+   "district": "Hay Linbiate",
+   "latitude": 34.044889,
+   "longitude": -6.814017,
+   "coordinatesSource": "source",
+   "phone": "+212537805858",
+   "dutyDate": "2027-01-04",
+   "dutyType": "day",
+   "dutyLabel": "Hay Linbiate (8h à 00h00)",
+   "hoursText": "8h-24h",
+   "dutyStartDate": "2027-01-04",
+   "dutyEndDate": "2027-01-04",
+   "sources": [
+    {
+     "sourceId": "guidepharmacies",
+     "sourceName": "guidepharmacies.ma",
+     "sourceUrl": "https://www.guidepharmacies.ma/pharmacies-de-garde/sale/pharmacie-machaallah-lafrougi.html",
+     "listingUrl": "https://www.guidepharmacies.ma/pharmacies-de-garde/sale.html?date=2027-01-04",
+     "sourcePublishedAt": "2027-01-04",
+     "lastCheckedAt": "2026-12-28T05:58:36.053Z",
+     "historyMatch": {
+      "start": "2027-01-04",
+      "end": "2027-01-04",
+      "label": "Planning hebdomadaire publié"
+     },
+     "dutyType": "day",
+     "dutyLabel": "Hay Linbiate (8h à 00h00)"
+    }
+   ],
+   "verificationStatus": "confirmed",
+   "confidenceLevel": "low",
+   "notes": [
+    "Planning publié à l’avance : à revérifier le jour même."
+   ]
+  },
+  {
+   "id": "sale-sabi",
+   "name": "Pharmacie Sabi",
+   "address": "N° 144 Lot, Sabi, Sect Nahda Laayayda",
+   "city": "sale",
+   "district": "El Mazza",
+   "latitude": 34.08102,
+   "longitude": -6.772859,
+   "coordinatesSource": "district",
+   "phone": "+212537876356",
+   "dutyDate": "2027-01-04",
+   "dutyType": "day",
+   "dutyLabel": "El Mazza (9h à 00h00)",
+   "hoursText": "9h-24h",
+   "dutyStartDate": "2027-01-04",
+   "dutyEndDate": "2027-01-04",
+   "sources": [
+    {
+     "sourceId": "guidepharmacies",
+     "sourceName": "guidepharmacies.ma",
+     "sourceUrl": "https://www.guidepharmacies.ma/pharmacies-de-garde/sale/pharmacie-sabi.html",
+     "listingUrl": "https://www.guidepharmacies.ma/pharmacies-de-garde/sale.html?date=2027-01-04",
+     "sourcePublishedAt": "2027-01-04",
+     "lastCheckedAt": "2026-12-28T05:58:36.053Z",
+     "historyMatch": {
+      "start": "2027-01-04",
+      "end": "2027-01-04",
+      "label": "Planning hebdomadaire publié"
+     },
+     "dutyType": "day",
+     "dutyLabel": "El Mazza (9h à 00h00)"
+    }
+   ],
+   "verificationStatus": "confirmed",
+   "confidenceLevel": "low",
+   "notes": [
+    "Planning publié à l’avance : à revérifier le jour même."
+   ]
+  },
+  {
+   "id": "sale-shems",
+   "name": "Pharmacie Shems",
+   "address": "Avenue Zarbia, N°4 Hssain",
+   "city": "sale",
+   "district": "Sala El Jadida",
+   "latitude": 34.0251288,
+   "longitude": -6.7613205,
+   "coordinatesSource": "source",
+   "phone": "+212537835289",
+   "dutyDate": "2027-01-04",
+   "dutyType": "continuous",
+   "dutyLabel": "Sala El Jadida (24h/24h)",
+   "hoursText": "24h/24",
+   "dutyStartDate": "2027-01-04",
+   "dutyEndDate": "2027-01-05",
+   "sources": [
+    {
+     "sourceId": "guidepharmacies",
+     "sourceName": "guidepharmacies.ma",
+     "sourceUrl": "https://www.guidepharmacies.ma/pharmacies-de-garde/sale/pharmacie-shems-24h.html",
+     "listingUrl": "https://www.guidepharmacies.ma/pharmacies-de-garde/sale.html?date=2027-01-04",
+     "sourcePublishedAt": "2027-01-04",
+     "lastCheckedAt": "2026-12-28T05:58:36.053Z",
+     "historyMatch": {
+      "start": "2027-01-04",
+      "end": "2027-01-05",
+      "label": "Planning hebdomadaire publié"
+     },
+     "dutyType": "continuous",
+     "dutyLabel": "Sala El Jadida (24h/24h)"
+    }
+   ],
+   "verificationStatus": "confirmed",
+   "confidenceLevel": "low",
+   "notes": [
+    "Planning publié à l’avance : à revérifier le jour même."
+   ]
+  },
+  {
+   "id": "temara-anouar",
+   "name": "Pharmacie Al Anouar",
+   "address": "380 secteur 3 oulad mtaâ",
+   "city": "temara",
+   "district": "Oulad Mtaâ",
+   "latitude": 33.93902,
+   "longitude": -6.8911516,
+   "coordinatesSource": "source",
+   "phone": "+212537603990",
+   "dutyDate": "2027-01-04",
+   "dutyType": "day",
+   "dutyLabel": "Oulad Mtaâ (9h00 à 00h00)",
+   "hoursText": "9h-24h",
+   "dutyStartDate": "2027-01-04",
+   "dutyEndDate": "2027-01-04",
+   "sources": [
+    {
+     "sourceId": "guidepharmacies",
+     "sourceName": "guidepharmacies.ma",
+     "sourceUrl": "https://www.guidepharmacies.ma/pharmacies-de-garde/ain-aouda/pharmacie-al-anouar-lun.html",
+     "listingUrl": "https://www.guidepharmacies.ma/pharmacies-de-garde/temara.html?date=2027-01-04",
+     "sourcePublishedAt": "2027-01-04",
+     "lastCheckedAt": "2026-12-28T05:58:36.053Z",
+     "historyMatch": {
+      "start": "2027-01-04",
+      "end": "2027-01-04",
+      "label": "Planning hebdomadaire publié"
+     },
+     "dutyType": "day",
+     "dutyLabel": "Oulad Mtaâ (9h00 à 00h00)"
+    }
+   ],
+   "verificationStatus": "confirmed",
+   "confidenceLevel": "low",
+   "notes": [
+    "Planning publié à l’avance : à revérifier le jour même."
+   ]
+  },
+  {
+   "id": "temara-hiba",
+   "name": "Pharmacie Al Hiba",
+   "address": "Lot 24H Sect 5 N°126 Massira 1",
+   "city": "temara",
+   "district": "El Massira",
+   "latitude": 33.931567,
+   "longitude": -6.901402,
+   "coordinatesSource": "district",
+   "phone": "+212537609970",
+   "dutyDate": "2027-01-04",
+   "dutyType": null,
+   "dutyLabel": "El Massira",
+   "hoursText": null,
+   "dutyStartDate": "2027-01-04",
+   "dutyEndDate": "2027-01-04",
+   "sources": [
+    {
+     "sourceId": "guidepharmacies",
+     "sourceName": "guidepharmacies.ma",
+     "sourceUrl": "https://www.guidepharmacies.ma/pharmacies-de-garde/ain-aouda/pharmacie-al-hiba.html",
+     "listingUrl": "https://www.guidepharmacies.ma/pharmacies-de-garde/temara.html?date=2027-01-04",
+     "sourcePublishedAt": "2027-01-04",
+     "lastCheckedAt": "2026-12-28T05:58:36.053Z",
+     "historyMatch": {
+      "start": "2027-01-04",
+      "end": "2027-01-04",
+      "label": "Planning hebdomadaire publié"
+     },
+     "dutyType": null,
+     "dutyLabel": "El Massira"
+    }
+   ],
+   "verificationStatus": "confirmed",
+   "confidenceLevel": "low",
+   "notes": [
+    "Planning publié à l’avance : à revérifier le jour même."
+   ]
+  },
+  {
+   "id": "temara-chatea",
+   "name": "Pharmacie Chatea",
+   "address": "N°39 residence chatea bethoven harhoura",
+   "city": "temara",
+   "district": "Harhoura",
+   "latitude": 33.9209774,
+   "longitude": -6.9620879,
+   "coordinatesSource": "source",
+   "phone": "+212537744975",
+   "dutyDate": "2027-01-04",
+   "dutyType": "continuous",
+   "dutyLabel": "Harhoura 24h/24h",
+   "hoursText": "24h/24",
+   "dutyStartDate": "2027-01-04",
+   "dutyEndDate": "2027-01-05",
+   "sources": [
+    {
+     "sourceId": "guidepharmacies",
+     "sourceName": "guidepharmacies.ma",
+     "sourceUrl": "https://www.guidepharmacies.ma/pharmacies-de-garde/ain-aouda/pharmacie-chatea.html",
+     "listingUrl": "https://www.guidepharmacies.ma/pharmacies-de-garde/temara.html?date=2027-01-04",
+     "sourcePublishedAt": "2027-01-04",
+     "lastCheckedAt": "2026-12-28T05:58:36.053Z",
+     "historyMatch": {
+      "start": "2027-01-04",
+      "end": "2027-01-05",
+      "label": "Planning hebdomadaire publié"
+     },
+     "dutyType": "continuous",
+     "dutyLabel": "Harhoura 24h/24h"
+    }
+   ],
+   "verificationStatus": "confirmed",
+   "confidenceLevel": "low",
+   "notes": [
+    "Planning publié à l’avance : à revérifier le jour même."
+   ]
+  },
+  {
+   "id": "temara-wifak-kheir",
+   "name": "Pharmacie Wifak El Kheir",
+   "address": "Imm B 10 N° 1 Lot Wifak El Kheir Témara",
+   "city": "temara",
+   "district": "Centre (Al Wifak)",
+   "latitude": 33.923154,
+   "longitude": -6.942151,
+   "coordinatesSource": "district",
+   "phone": "+212530394555",
+   "dutyDate": "2027-01-04",
+   "dutyType": null,
+   "dutyLabel": "Centre (Al Wifak)",
+   "hoursText": null,
+   "dutyStartDate": "2027-01-04",
+   "dutyEndDate": "2027-01-04",
+   "sources": [
+    {
+     "sourceId": "guidepharmacies",
+     "sourceName": "guidepharmacies.ma",
+     "sourceUrl": "https://www.guidepharmacies.ma/pharmacies-de-garde/ain-aouda/pharmacie-wifak-el-kheir.html",
+     "listingUrl": "https://www.guidepharmacies.ma/pharmacies-de-garde/temara.html?date=2027-01-04",
+     "sourcePublishedAt": "2027-01-04",
+     "lastCheckedAt": "2026-12-28T05:58:36.053Z",
+     "historyMatch": {
+      "start": "2027-01-04",
+      "end": "2027-01-04",
+      "label": "Planning hebdomadaire publié"
+     },
+     "dutyType": null,
+     "dutyLabel": "Centre (Al Wifak)"
+    }
+   ],
+   "verificationStatus": "confirmed",
+   "confidenceLevel": "low",
+   "notes": [
+    "Planning publié à l’avance : à revérifier le jour même."
+   ]
+  }
+ ]
+}

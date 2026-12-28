@@ -2628,5 +2628,60 @@
   "address": "1319, Im B, Lot Al Wifak",
   "phone": "+212537616589",
   "at": "2026-12-27T15:56:32.108Z"
+ },
+ "rabat|pharmacie la rosee": {
+  "address": "Hay Nahda 2 N° 188 Extension 3 En Face Mawazine",
+  "phone": "+212537639266",
+  "at": "2026-12-28T05:58:45.078Z"
+ },
+ "rabat|pharmacie les terrasses dar essalam": {
+  "address": "Rue Bani Meskine , résidence Terrasses Dar Essalam A1C3 Orangeraie Souissi،Près mosquée Annasr 300m",
+  "phone": "+212530319856",
+  "at": "2026-12-28T05:58:48.054Z"
+ },
+ "rabat|pharmacie louka pharma": {
+  "address": "23 Avenue Mohammed VI",
+  "phone": "+212537634912",
+  "at": "2026-12-28T05:58:51.158Z"
+ },
+ "sale|pharmacie safaa": {
+  "address": "El ayadia , Près de la mosquée imam Malik",
+  "phone": "+212537784692",
+  "at": "2026-12-28T05:58:57.003Z"
+ },
+ "sale|pharmacie ya-zamane": {
+  "address": "Km3 Route de Kénitra (En face du marché de gros, et d'AutoHall FORD & NISSAN)",
+  "phone": "+212537878800",
+  "at": "2026-12-28T05:58:59.913Z"
+ },
+ "sale|pharmacie la marina": {
+  "address": "Résidence Bab el Bahr (Fluvial), Immeuble 3, Commerce 4, La Marina",
+  "phone": "+212537565308",
+  "at": "2026-12-28T05:59:02.937Z"
+ },
+ "temara|pharmacie wifak el kheir": {
+  "address": "Imm B 10 N° 1 Lot Wifak El Kheir Témara",
+  "phone": "+212530394555",
+  "at": "2026-12-28T05:59:14.257Z"
+ },
+ "temara|pharmacie al oussoul": {
+  "address": "22, lot al oussoul Témara",
+  "phone": "+212538149928",
+  "at": "2026-12-28T05:59:20.296Z"
+ },
+ "temara|pharmacie bissmillah": {
+  "address": "27 lotissement el wahda",
+  "phone": "+212537641888",
+  "at": "2026-12-28T05:59:23.583Z"
+ },
+ "temara|pharmacie fathallah": {
+  "address": "3 ,Imm.1 ,Res. Sitro-Allah 2,, Avenue Tarik ibnou Zyad",
+  "phone": "+212537740494",
+  "at": "2026-12-28T05:59:25.992Z"
+ },
+ "temara|pharmacie haj kamal": {
+  "address": "203,lot Khalouta 1, A Proximite De Masjid, Al Rahmane, wifak ( 6éme arrodissement de police,, et hammam BAHIAT AL WIFAK )",
+  "phone": "+212537643224",
+  "at": "2026-12-28T05:59:29.050Z"
  }
 }
