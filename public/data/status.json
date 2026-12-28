@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-28T05:58:36.053Z",
+ "generatedAt": "2026-12-28T16:17:40.814Z",
  "todayMorocco": "2026-12-28",
  "dates": [
   "2026-10-29",
@@ -65,9 +65,9 @@
    "url": "https://www.annuaire-gratuit.ma/pharmacie-garde-rabat.html",
    "ok": true,
    "pageDate": "2026-12-28",
-   "count": 10,
+   "count": 6,
    "error": null,
-   "checkedAt": "2026-12-28T05:58:36.053Z"
+   "checkedAt": "2026-12-28T16:17:40.814Z"
   },
   {
    "sourceId": "annuaire-gratuit",
@@ -76,9 +76,9 @@
    "url": "https://www.annuaire-gratuit.ma/pharmacie-garde-sale.html",
    "ok": true,
    "pageDate": "2026-12-28",
-   "count": 11,
+   "count": 8,
    "error": null,
-   "checkedAt": "2026-12-28T05:58:36.053Z"
+   "checkedAt": "2026-12-28T16:17:40.814Z"
   },
   {
    "sourceId": "annuaire-gratuit",
@@ -87,9 +87,9 @@
    "url": "https://www.annuaire-gratuit.ma/pharmacie-garde-temara.html",
    "ok": true,
    "pageDate": "2026-12-28",
-   "count": 5,
+   "count": 3,
    "error": null,
-   "checkedAt": "2026-12-28T05:58:36.053Z"
+   "checkedAt": "2026-12-28T16:17:40.814Z"
   },
   {
    "sourceId": "guidepharmacies",
@@ -97,10 +97,10 @@
    "city": "rabat",
    "url": "https://www.guidepharmacies.ma/pharmacies-de-garde/rabat.html",
    "ok": true,
-   "pageDate": "2026-12-21",
-   "count": 6,
+   "pageDate": "2026-12-28",
+   "count": 56,
    "error": null,
-   "checkedAt": "2026-12-28T05:58:36.053Z"
+   "checkedAt": "2026-12-28T16:17:40.814Z"
   },
   {
    "sourceId": "guidepharmacies",
@@ -111,7 +111,7 @@
    "pageDate": "2027-01-04",
    "count": 58,
    "error": null,
-   "checkedAt": "2026-12-28T05:58:36.053Z"
+   "checkedAt": "2026-12-28T16:17:40.814Z"
   },
   {
    "sourceId": "guidepharmacies",
@@ -119,10 +119,10 @@
    "city": "sale",
    "url": "https://www.guidepharmacies.ma/pharmacies-de-garde/sale.html",
    "ok": true,
-   "pageDate": "2026-12-21",
-   "count": 10,
+   "pageDate": "2026-12-28",
+   "count": 58,
    "error": null,
-   "checkedAt": "2026-12-28T05:58:36.053Z"
+   "checkedAt": "2026-12-28T16:17:40.814Z"
   },
   {
    "sourceId": "guidepharmacies",
@@ -133,7 +133,7 @@
    "pageDate": "2027-01-04",
    "count": 62,
    "error": null,
-   "checkedAt": "2026-12-28T05:58:36.053Z"
+   "checkedAt": "2026-12-28T16:17:40.814Z"
   },
   {
    "sourceId": "guidepharmacies",
@@ -141,10 +141,10 @@
    "city": "temara",
    "url": "https://www.guidepharmacies.ma/pharmacies-de-garde/temara.html",
    "ok": true,
-   "pageDate": "2026-12-21",
-   "count": 2,
+   "pageDate": "2026-12-28",
+   "count": 38,
    "error": null,
-   "checkedAt": "2026-12-28T05:58:36.053Z"
+   "checkedAt": "2026-12-28T16:17:40.814Z"
   },
   {
    "sourceId": "guidepharmacies",
@@ -153,9 +153,9 @@
    "url": "https://www.guidepharmacies.ma/pharmacies-de-garde/temara.html?date=2027-01-04",
    "ok": true,
    "pageDate": "2027-01-04",
-   "count": 28,
+   "count": 33,
    "error": null,
-   "checkedAt": "2026-12-28T05:58:36.053Z"
+   "checkedAt": "2026-12-28T16:17:40.814Z"
   }
  ],
  "connectors": [
