@@ -1,6 +1,6 @@
 {
  "date": "2026-12-28",
- "generatedAt": "2026-12-29T17:52:23.831Z",
+ "generatedAt": "2026-12-29T23:25:31.548Z",
  "records": [
   {
    "id": "rabat-masjid",
@@ -857,14 +857,14 @@
      "sourceUrl": "https://www.annuaire-gratuit.ma/pharmacies/pharmacie-jardins-des-oudayas-s236257.html",
      "listingUrl": "https://www.annuaire-gratuit.ma/pharmacie-garde-temara.html",
      "sourcePublishedAt": "2026-12-29",
-     "lastCheckedAt": "2026-12-29T17:52:23.831Z",
+     "lastCheckedAt": "2026-12-29T23:25:31.548Z",
      "historyMatch": {
       "start": "2026-12-28",
       "end": "2026-12-29",
       "label": "Garde Jour"
      },
-     "dutyType": null,
-     "dutyLabel": null
+     "dutyType": "day",
+     "dutyLabel": "Garde de jour"
     }
    ],
    "verificationStatus": "confirmed",
@@ -909,14 +909,14 @@
      "sourceUrl": "https://www.annuaire-gratuit.ma/pharmacies/pharmacie-rim-s241532.html",
      "listingUrl": "https://www.annuaire-gratuit.ma/pharmacie-garde-temara.html",
      "sourcePublishedAt": "2026-12-29",
-     "lastCheckedAt": "2026-12-29T17:52:23.831Z",
+     "lastCheckedAt": "2026-12-29T23:25:31.548Z",
      "historyMatch": {
       "start": "2026-12-28",
       "end": "2026-12-29",
       "label": "Garde Jour"
      },
-     "dutyType": null,
-     "dutyLabel": null
+     "dutyType": "day",
+     "dutyLabel": "Garde de jour"
     }
    ],
    "verificationStatus": "confirmed",
