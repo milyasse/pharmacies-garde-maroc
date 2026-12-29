@@ -18039,6 +18039,11 @@
    "longitude": -6.8000194,
    "history": [
     {
+     "start": "2026-12-28",
+     "end": "2026-12-29",
+     "label": "Garde Jour et Nuit"
+    },
+    {
      "start": "2026-12-27",
      "end": "2026-12-28",
      "label": "Garde Jour et Nuit"
@@ -18081,16 +18086,11 @@
     {
      "start": "2026-09-08",
      "end": "2026-09-09",
-     "label": "Garde Jour et Nuit"
-    },
-    {
-     "start": "2026-08-25",
-     "end": "2026-08-26",
      "label": "Garde Jour et Nuit Avis sur Pharmacie El Khem"
     }
    ]
   },
-  "fetchedAt": "2026-12-27T15:52:49.811Z"
+  "fetchedAt": "2026-12-29T01:45:12.791Z"
  },
  "s241417": {
   "detail": {
@@ -25848,6 +25848,11 @@
    "longitude": -6.8991385,
    "history": [
     {
+     "start": "2026-12-28",
+     "end": "2026-12-29",
+     "label": "Garde Jour"
+    },
+    {
      "start": "2026-12-27",
      "end": "2026-12-28",
      "label": "Garde Jour"
@@ -25890,16 +25895,11 @@
     {
      "start": "2026-10-09",
      "end": "2026-10-10",
-     "label": "Garde Jour"
-    },
-    {
-     "start": "2026-10-08",
-     "end": "2026-10-09",
      "label": "Garde Jour Avis sur Pharmacie Jardins des Oud"
     }
    ]
   },
-  "fetchedAt": "2026-12-27T15:53:10.827Z"
+  "fetchedAt": "2026-12-29T01:45:15.685Z"
  },
  "s254722": {
   "detail": {
