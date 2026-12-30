@@ -18349,6 +18349,11 @@
    "longitude": -6.8885059,
    "history": [
     {
+     "start": "2026-12-29",
+     "end": "2026-12-30",
+     "label": "Garde Jour"
+    },
+    {
      "start": "2026-12-28",
      "end": "2026-12-29",
      "label": "Garde Jour"
@@ -18391,16 +18396,11 @@
     {
      "start": "2026-10-11",
      "end": "2026-10-12",
-     "label": "Garde Jour"
-    },
-    {
-     "start": "2026-10-10",
-     "end": "2026-10-11",
      "label": "Garde Jour Avis sur Pharmacie Rim Aucun avis"
     }
    ]
   },
-  "fetchedAt": "2026-12-28T16:18:06.715Z"
+  "fetchedAt": "2026-12-30T00:56:59.766Z"
  },
  "s258080": {
   "detail": {
@@ -25848,6 +25848,11 @@
    "longitude": -6.8991385,
    "history": [
     {
+     "start": "2026-12-29",
+     "end": "2026-12-30",
+     "label": "Garde Jour"
+    },
+    {
      "start": "2026-12-28",
      "end": "2026-12-29",
      "label": "Garde Jour"
@@ -25890,16 +25895,11 @@
     {
      "start": "2026-11-14",
      "end": "2026-11-15",
-     "label": "Garde Jour"
-    },
-    {
-     "start": "2026-10-09",
-     "end": "2026-10-10",
      "label": "Garde Jour Avis sur Pharmacie Jardins des Oud"
     }
    ]
   },
-  "fetchedAt": "2026-12-29T01:45:15.685Z"
+  "fetchedAt": "2026-12-30T00:57:01.277Z"
  },
  "s254722": {
   "detail": {
