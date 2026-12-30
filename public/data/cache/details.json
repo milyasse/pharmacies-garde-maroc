@@ -1620,6 +1620,16 @@
    "longitude": -6.81402016,
    "history": [
     {
+     "start": "2026-12-30",
+     "end": "2026-12-31",
+     "label": "Garde Jour et Nuit"
+    },
+    {
+     "start": "2026-12-10",
+     "end": "2026-12-11",
+     "label": "Garde Jour et Nuit"
+    },
+    {
      "start": "2026-11-20",
      "end": "2026-11-21",
      "label": "Garde Jour et Nuit"
@@ -1657,21 +1667,11 @@
     {
      "start": "2026-08-14",
      "end": "2026-08-15",
-     "label": "Garde Jour et Nuit"
-    },
-    {
-     "start": "2026-07-24",
-     "end": "2026-07-25",
-     "label": "Garde Jour et Nuit"
-    },
-    {
-     "start": "2026-07-19",
-     "end": "2026-07-20",
-     "label": "Garde Jour FAQ Questions fréquentes sur Pharm"
+     "label": "Garde Jour et Nuit Avis sur Pharmacie Sidi Ab"
     }
    ]
   },
-  "fetchedAt": "2026-11-20T12:44:12.598Z"
+  "fetchedAt": "2026-12-30T14:02:04.058Z"
  },
  "s237416": {
   "detail": {
@@ -2054,6 +2054,11 @@
    "longitude": -6.9154473,
    "history": [
     {
+     "start": "2026-12-30",
+     "end": "2026-12-31",
+     "label": "Garde Jour et Nuit"
+    },
+    {
      "start": "2026-12-27",
      "end": "2026-12-28",
      "label": "Garde Jour et Nuit"
@@ -2096,16 +2101,11 @@
     {
      "start": "2025-11-22",
      "end": "2025-11-23",
-     "label": "Garde Jour et Nuit"
-    },
-    {
-     "start": "2023-11-28",
-     "end": "2023-11-29",
      "label": "Garde Jour et Nuit Avis sur Pharmacie Al Hila"
     }
    ]
   },
-  "fetchedAt": "2026-12-27T15:53:06.363Z"
+  "fetchedAt": "2026-12-30T14:02:30.443Z"
  },
  "s252577": {
   "detail": {
@@ -3036,6 +3036,16 @@
    "longitude": -6.81402016,
    "history": [
     {
+     "start": "2026-12-30",
+     "end": "2026-12-31",
+     "label": "Garde Jour"
+    },
+    {
+     "start": "2026-12-04",
+     "end": "2026-12-05",
+     "label": "Garde Jour et Nuit"
+    },
+    {
      "start": "2026-11-10",
      "end": "2026-11-11",
      "label": "Garde Jour"
@@ -3073,21 +3083,11 @@
     {
      "start": "2026-07-03",
      "end": "2026-07-04",
-     "label": "Garde Jour et Nuit"
-    },
-    {
-     "start": "2026-06-09",
-     "end": "2026-06-10",
-     "label": "Garde Jour et Nuit"
-    },
-    {
-     "start": "2026-04-15",
-     "end": "2026-04-16",
-     "label": "Garde Jour et Nuit FAQ Questions fréquentes s"
+     "label": "Garde Jour et Nuit Avis sur Pharmacie Assabil"
     }
    ]
   },
-  "fetchedAt": "2026-11-10T15:45:36.703Z"
+  "fetchedAt": "2026-12-30T14:02:24.443Z"
  },
  "s236237": {
   "detail": {
@@ -3904,6 +3904,16 @@
    "longitude": -6.80853987,
    "history": [
     {
+     "start": "2026-12-30",
+     "end": "2026-12-31",
+     "label": "Garde Jour"
+    },
+    {
+     "start": "2026-12-11",
+     "end": "2026-12-12",
+     "label": "Garde Jour"
+    },
+    {
      "start": "2026-11-24",
      "end": "2026-11-25",
      "label": "Garde Jour"
@@ -3941,21 +3951,11 @@
     {
      "start": "2026-08-20",
      "end": "2026-08-21",
-     "label": "Garde Jour"
-    },
-    {
-     "start": "2026-07-31",
-     "end": "2026-08-01",
-     "label": "Garde Jour"
-    },
-    {
-     "start": "2026-07-13",
-     "end": "2026-07-14",
-     "label": "Garde Jour FAQ Questions fréquentes sur Pharm"
+     "label": "Garde Jour Avis sur Pharmacie Touti Aucun avi"
     }
    ]
   },
-  "fetchedAt": "2026-11-24T17:29:28.742Z"
+  "fetchedAt": "2026-12-30T14:02:05.450Z"
  },
  "s238611": {
   "detail": {
@@ -8003,6 +8003,11 @@
    "longitude": -6.8818687,
    "history": [
     {
+     "start": "2026-12-30",
+     "end": "2026-12-31",
+     "label": "Garde Jour et Nuit"
+    },
+    {
      "start": "2026-11-26",
      "end": "2026-11-27",
      "label": "Garde Jour"
@@ -8045,16 +8050,11 @@
     {
      "start": "2026-04-24",
      "end": "2026-04-25",
-     "label": "Garde Jour"
-    },
-    {
-     "start": "2026-03-23",
-     "end": "2026-03-24",
-     "label": "Garde Jour FAQ Questions fréquentes sur Pharm"
+     "label": "Garde Jour Avis sur Pharmacie Assabah Aucun a"
     }
    ]
   },
-  "fetchedAt": "2026-11-26T10:43:56.324Z"
+  "fetchedAt": "2026-12-30T14:01:57.836Z"
  },
  "s243442": {
   "detail": {
@@ -8065,6 +8065,11 @@
    "longitude": -6.8809463,
    "history": [
     {
+     "start": "2026-12-30",
+     "end": "2026-12-31",
+     "label": "Garde Jour"
+    },
+    {
      "start": "2026-11-26",
      "end": "2026-11-27",
      "label": "Garde Jour"
@@ -8107,16 +8112,11 @@
     {
      "start": "2026-04-24",
      "end": "2026-04-25",
-     "label": "Garde Jour"
-    },
-    {
-     "start": "2026-03-23",
-     "end": "2026-03-24",
-     "label": "Garde Jour et Nuit FAQ Questions fréquentes s"
+     "label": "Garde Jour Avis sur Pharmacie El Kouass Aucun"
     }
    ]
   },
-  "fetchedAt": "2026-11-26T10:43:57.829Z"
+  "fetchedAt": "2026-12-30T14:01:59.347Z"
  },
  "s253988": {
   "detail": {
@@ -8127,6 +8127,11 @@
    "longitude": -6.8408929,
    "history": [
     {
+     "start": "2026-12-30",
+     "end": "2026-12-31",
+     "label": "Garde Jour"
+    },
+    {
      "start": "2026-11-26",
      "end": "2026-11-27",
      "label": "Garde Jour et Nuit"
@@ -8169,16 +8174,11 @@
     {
      "start": "2026-04-24",
      "end": "2026-04-25",
-     "label": "Garde Jour et Nuit"
-    },
-    {
-     "start": "2026-03-23",
-     "end": "2026-03-24",
-     "label": "Garde Jour FAQ Questions fréquentes sur Pharm"
+     "label": "Garde Jour et Nuit Avis sur Pharmacie L"
     }
    ]
   },
-  "fetchedAt": "2026-11-26T10:43:59.321Z"
+  "fetchedAt": "2026-12-30T14:02:00.857Z"
  },
  "s237256": {
   "detail": {
@@ -9853,6 +9853,11 @@
    "longitude": -6.82715988,
    "history": [
     {
+     "start": "2026-12-30",
+     "end": "2026-12-31",
+     "label": "Garde Jour"
+    },
+    {
      "start": "2026-11-27",
      "end": "2026-11-28",
      "label": "Garde Jour"
@@ -9895,16 +9900,11 @@
     {
      "start": "2026-07-14",
      "end": "2026-07-15",
-     "label": "Garde Jour"
-    },
-    {
-     "start": "2026-06-10",
-     "end": "2026-06-11",
-     "label": "Garde Jour FAQ Questions fréquentes sur Pharm"
+     "label": "Garde Jour Avis sur Pharmacie Centre Chèques"
     }
    ]
   },
-  "fetchedAt": "2026-11-27T13:45:15.590Z"
+  "fetchedAt": "2026-12-30T14:01:53.328Z"
  },
  "s238259": {
   "detail": {
@@ -10530,6 +10530,11 @@
    "longitude": -6.7532153,
    "history": [
     {
+     "start": "2026-12-30",
+     "end": "2026-12-31",
+     "label": "Garde Jour"
+    },
+    {
      "start": "2026-11-26",
      "end": "2026-11-27",
      "label": "Garde Jour"
@@ -10572,16 +10577,11 @@
     {
      "start": "2026-04-05",
      "end": "2026-04-06",
-     "label": "Garde Jour"
-    },
-    {
-     "start": "2026-04-04",
-     "end": "2026-04-05",
-     "label": "Garde Jour FAQ Questions fréquentes sur Pharm"
+     "label": "Garde Jour Avis sur Pharmacie Tajeddine Aucun"
     }
    ]
   },
-  "fetchedAt": "2026-11-26T10:44:09.829Z"
+  "fetchedAt": "2026-12-30T14:02:23.120Z"
  },
  "s253995": {
   "detail": {
@@ -16100,6 +16100,11 @@
    "longitude": -6.8374499,
    "history": [
     {
+     "start": "2026-12-30",
+     "end": "2026-12-31",
+     "label": "Garde Jour et Nuit"
+    },
+    {
      "start": "2026-10-30",
      "end": "2026-10-31",
      "label": "Garde Jour et Nuit"
@@ -16142,16 +16147,11 @@
     {
      "start": "2025-11-22",
      "end": "2025-11-23",
-     "label": "Garde Jour et Nuit"
-    },
-    {
-     "start": "2025-10-10",
-     "end": "2025-10-11",
-     "label": "Garde Jour et Nuit FAQ Questions fréquentes s"
+     "label": "Garde Jour et Nuit Avis sur Pharmacie Benjell"
     }
    ]
   },
-  "fetchedAt": "2026-10-30T10:46:13.391Z"
+  "fetchedAt": "2026-12-30T14:01:54.836Z"
  },
  "s241887": {
   "detail": {
@@ -19879,6 +19879,11 @@
    "longitude": -6.8931878,
    "history": [
     {
+     "start": "2026-12-30",
+     "end": "2026-12-31",
+     "label": "Garde Jour et Nuit"
+    },
+    {
      "start": "2026-11-18",
      "end": "2026-11-19",
      "label": "Garde Jour et Nuit"
@@ -19921,16 +19926,11 @@
     {
      "start": "2026-03-23",
      "end": "2026-03-24",
-     "label": "Garde Jour et Nuit"
-    },
-    {
-     "start": "2026-02-20",
-     "end": "2026-02-21",
-     "label": "Garde Jour et Nuit FAQ Questions fréquentes s"
+     "label": "Garde Jour et Nuit Avis sur Pharmacie Al Ihss"
     }
    ]
   },
-  "fetchedAt": "2026-11-18T16:43:02.879Z"
+  "fetchedAt": "2026-12-30T14:02:31.923Z"
  },
  "s147658": {
   "detail": {
@@ -21543,6 +21543,11 @@
    "longitude": -6.81402016,
    "history": [
     {
+     "start": "2026-12-30",
+     "end": "2026-12-31",
+     "label": "Garde Jour et Nuit"
+    },
+    {
      "start": "2026-11-16",
      "end": "2026-11-17",
      "label": "Garde Jour et Nuit"
@@ -21585,16 +21590,11 @@
     {
      "start": "2026-03-15",
      "end": "2026-03-16",
-     "label": "Garde Jour et Nuit"
-    },
-    {
-     "start": "2026-03-14",
-     "end": "2026-03-15",
-     "label": "Garde Jour et Nuit FAQ Questions fréquentes s"
+     "label": "Garde Jour et Nuit Avis sur Pharmacie Annaim"
     }
    ]
   },
-  "fetchedAt": "2026-11-16T17:24:17.596Z"
+  "fetchedAt": "2026-12-30T14:02:27.421Z"
  },
  "s56705": {
   "detail": {
@@ -23254,6 +23254,11 @@
    "longitude": -6.81402016,
    "history": [
     {
+     "start": "2026-12-30",
+     "end": "2026-12-31",
+     "label": "Garde Jour et Nuit"
+    },
+    {
      "start": "2026-11-10",
      "end": "2026-11-11",
      "label": "Garde Jour et Nuit"
@@ -23296,16 +23301,11 @@
     {
      "start": "2025-12-07",
      "end": "2025-12-08",
-     "label": "Garde Jour et Nuit"
-    },
-    {
-     "start": "2025-12-06",
-     "end": "2025-12-07",
-     "label": "Garde Jour et Nuit FAQ Questions fréquentes s"
+     "label": "Garde Jour et Nuit Avis sur Pharmacie Ifriqui"
     }
    ]
   },
-  "fetchedAt": "2026-11-10T15:45:29.200Z"
+  "fetchedAt": "2026-12-30T14:02:06.854Z"
  },
  "s241045": {
   "detail": {
@@ -24308,6 +24308,11 @@
    "longitude": -6.84677982,
    "history": [
     {
+     "start": "2026-12-30",
+     "end": "2026-12-31",
+     "label": "Garde Jour et Nuit"
+    },
+    {
      "start": "2026-11-12",
      "end": "2026-11-13",
      "label": "Garde Jour et Nuit"
@@ -24350,16 +24355,11 @@
     {
      "start": "2026-02-10",
      "end": "2026-02-11",
-     "label": "Garde Jour et Nuit"
-    },
-    {
-     "start": "2025-12-23",
-     "end": "2025-12-24",
-     "label": "Garde Jour et Nuit FAQ Questions fréquentes s"
+     "label": "Garde Jour et Nuit Avis sur Pharmacie Bab Mar"
     }
    ]
   },
-  "fetchedAt": "2026-11-12T12:32:07.247Z"
+  "fetchedAt": "2026-12-30T14:01:51.829Z"
  },
  "s237194": {
   "detail": {
@@ -24680,6 +24680,11 @@
    "longitude": -6.81402016,
    "history": [
     {
+     "start": "2026-12-30",
+     "end": "2026-12-31",
+     "label": "Garde Jour et Nuit"
+    },
+    {
      "start": "2026-11-12",
      "end": "2026-11-13",
      "label": "Garde Jour et Nuit"
@@ -24717,11 +24722,11 @@
     {
      "start": "2020-02-26",
      "end": "2020-02-27",
-     "label": "Garde Jour et Nuit FAQ Questions fréquentes s"
+     "label": "Garde Jour et Nuit Avis sur Pharmacie Hamza A"
     }
    ]
   },
-  "fetchedAt": "2026-11-12T12:32:21.686Z"
+  "fetchedAt": "2026-12-30T14:02:08.343Z"
  },
  "s249851": {
   "detail": {
@@ -25994,6 +25999,21 @@
    "longitude": -6.8399983,
    "history": [
     {
+     "start": "2026-12-30",
+     "end": "2026-12-31",
+     "label": "Garde Jour et Nuit"
+    },
+    {
+     "start": "2026-12-06",
+     "end": "2026-12-07",
+     "label": "Garde Jour et Nuit"
+    },
+    {
+     "start": "2026-12-05",
+     "end": "2026-12-06",
+     "label": "Garde Jour et Nuit"
+    },
+    {
      "start": "2026-11-16",
      "end": "2026-11-17",
      "label": "Garde Jour et Nuit"
@@ -26026,26 +26046,11 @@
     {
      "start": "2026-06-07",
      "end": "2026-06-08",
-     "label": "Garde Jour et Nuit"
-    },
-    {
-     "start": "2026-06-06",
-     "end": "2026-06-07",
-     "label": "Garde Jour et Nuit"
-    },
-    {
-     "start": "2026-03-30",
-     "end": "2026-03-31",
-     "label": "Garde Jour et Nuit"
-    },
-    {
-     "start": "2026-03-18",
-     "end": "2026-03-19",
-     "label": "Garde Jour et Nuit FAQ Questions fréquentes s"
+     "label": "Garde Jour et Nuit Avis sur Pharmacie de la M"
     }
    ]
   },
-  "fetchedAt": "2026-11-16T17:23:58.087Z"
+  "fetchedAt": "2026-12-30T14:01:56.347Z"
  },
  "s236909": {
   "detail": {
@@ -30316,5 +30321,67 @@
    ]
   },
   "fetchedAt": "2026-12-29T15:56:37.198Z"
+ },
+ "s236315": {
+  "detail": {
+   "name": "Pharmacie Errai",
+   "address": "safaa 3 n°1 hssain",
+   "phone": "+212537829760",
+   "latitude": 34.04489899,
+   "longitude": -6.81402016,
+   "history": [
+    {
+     "start": "2026-12-30",
+     "end": "2026-12-31",
+     "label": "Garde Jour et Nuit"
+    },
+    {
+     "start": "2026-11-29",
+     "end": "2026-11-30",
+     "label": "Garde Jour"
+    },
+    {
+     "start": "2026-11-28",
+     "end": "2026-11-29",
+     "label": "Garde Jour et Nuit"
+    },
+    {
+     "start": "2026-03-30",
+     "end": "2026-03-31",
+     "label": "Garde Jour et Nuit"
+    },
+    {
+     "start": "2026-02-20",
+     "end": "2026-02-21",
+     "label": "Garde Jour"
+    },
+    {
+     "start": "2026-01-19",
+     "end": "2026-01-20",
+     "label": "Garde Jour et Nuit"
+    },
+    {
+     "start": "2025-12-16",
+     "end": "2025-12-17",
+     "label": "Garde Jour"
+    },
+    {
+     "start": "2025-12-14",
+     "end": "2025-12-15",
+     "label": "Garde Jour"
+    },
+    {
+     "start": "2025-12-13",
+     "end": "2025-12-14",
+     "label": "Garde Jour et Nuit"
+    },
+    {
+     "start": "2025-10-09",
+     "end": "2025-10-10",
+     "label": "Garde Jour Avis sur Pharmacie Errai Aucun avi"
+    }
+   ]
+  },
+  "fetchedAt": "2026-12-30T14:02:25.924Z"
  }
 }
