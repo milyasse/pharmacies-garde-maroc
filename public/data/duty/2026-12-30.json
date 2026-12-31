@@ -1,6 +1,6 @@
 {
  "date": "2026-12-30",
- "generatedAt": "2026-12-31T02:26:33.683Z",
+ "generatedAt": "2026-12-31T12:07:58.098Z",
  "records": [
   {
    "id": "rabat-assabah",
@@ -468,9 +468,7 @@
    ],
    "verificationStatus": "confirmed",
    "confidenceLevel": "high",
-   "notes": [
-    "Numéros de téléphone différents selon les sources."
-   ]
+   "notes": []
   },
   {
    "id": "sale-wahda",
@@ -522,9 +520,7 @@
    ],
    "verificationStatus": "confirmed",
    "confidenceLevel": "high",
-   "notes": [
-    "Numéros de téléphone différents selon les sources."
-   ]
+   "notes": []
   },
   {
    "id": "sale-errai",
@@ -1019,14 +1015,14 @@
      "sourceUrl": "https://www.annuaire-gratuit.ma/pharmacies/pharmacie-jardins-des-oudayas-s236257.html",
      "listingUrl": "https://www.annuaire-gratuit.ma/pharmacie-garde-temara.html",
      "sourcePublishedAt": "2026-12-31",
-     "lastCheckedAt": "2026-12-31T02:26:33.683Z",
+     "lastCheckedAt": "2026-12-31T12:07:58.098Z",
      "historyMatch": {
       "start": "2026-12-30",
       "end": "2026-12-31",
       "label": "Garde Jour"
      },
-     "dutyType": "day",
-     "dutyLabel": "Garde de jour"
+     "dutyType": null,
+     "dutyLabel": null
     }
    ],
    "verificationStatus": "confirmed",
@@ -1071,14 +1067,14 @@
      "sourceUrl": "https://www.annuaire-gratuit.ma/pharmacies/pharmacie-rim-s241532.html",
      "listingUrl": "https://www.annuaire-gratuit.ma/pharmacie-garde-temara.html",
      "sourcePublishedAt": "2026-12-31",
-     "lastCheckedAt": "2026-12-31T02:26:33.683Z",
+     "lastCheckedAt": "2026-12-31T12:07:58.098Z",
      "historyMatch": {
       "start": "2026-12-30",
       "end": "2026-12-31",
       "label": "Garde Jour"
      },
-     "dutyType": "day",
-     "dutyLabel": "Garde de jour"
+     "dutyType": null,
+     "dutyLabel": null
     }
    ],
    "verificationStatus": "confirmed",
