@@ -10468,6 +10468,16 @@
    "longitude": -6.81402016,
    "history": [
     {
+     "start": "2026-12-30",
+     "end": "2026-12-31",
+     "label": "Garde Jour"
+    },
+    {
+     "start": "2026-12-08",
+     "end": "2026-12-09",
+     "label": "Garde Jour"
+    },
+    {
      "start": "2026-11-16",
      "end": "2026-11-17",
      "label": "Garde Jour"
@@ -10505,21 +10515,11 @@
     {
      "start": "2026-07-24",
      "end": "2026-07-25",
-     "label": "Garde Jour"
-    },
-    {
-     "start": "2026-07-02",
-     "end": "2026-07-03",
-     "label": "Garde Jour"
-    },
-    {
-     "start": "2026-06-10",
-     "end": "2026-06-11",
-     "label": "Garde Jour FAQ Questions fréquentes sur Pharm"
+     "label": "Garde Jour Avis sur Pharmacie ElWahda Aucun a"
     }
    ]
   },
-  "fetchedAt": "2026-11-16T17:24:11.599Z"
+  "fetchedAt": "2026-12-31T00:38:07.846Z"
  },
  "s252648": {
   "detail": {
@@ -18349,6 +18349,11 @@
    "longitude": -6.8885059,
    "history": [
     {
+     "start": "2026-12-30",
+     "end": "2026-12-31",
+     "label": "Garde Jour"
+    },
+    {
      "start": "2026-12-29",
      "end": "2026-12-30",
      "label": "Garde Jour"
@@ -18391,16 +18396,11 @@
     {
      "start": "2026-11-02",
      "end": "2026-11-03",
-     "label": "Garde Jour"
-    },
-    {
-     "start": "2026-10-11",
-     "end": "2026-10-12",
      "label": "Garde Jour Avis sur Pharmacie Rim Aucun avis"
     }
    ]
   },
-  "fetchedAt": "2026-12-30T00:56:59.766Z"
+  "fetchedAt": "2026-12-31T00:38:10.891Z"
  },
  "s258080": {
   "detail": {
@@ -25853,6 +25853,11 @@
    "longitude": -6.8991385,
    "history": [
     {
+     "start": "2026-12-30",
+     "end": "2026-12-31",
+     "label": "Garde Jour"
+    },
+    {
      "start": "2026-12-29",
      "end": "2026-12-30",
      "label": "Garde Jour"
@@ -25895,16 +25900,11 @@
     {
      "start": "2026-11-15",
      "end": "2026-11-16",
-     "label": "Garde Jour"
-    },
-    {
-     "start": "2026-11-14",
-     "end": "2026-11-15",
      "label": "Garde Jour Avis sur Pharmacie Jardins des Oud"
     }
    ]
   },
-  "fetchedAt": "2026-12-30T00:57:01.277Z"
+  "fetchedAt": "2026-12-31T00:38:12.328Z"
  },
  "s254722": {
   "detail": {
