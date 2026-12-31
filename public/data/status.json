@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-31T00:38:02.603Z",
+ "generatedAt": "2026-12-31T02:26:33.683Z",
  "todayMorocco": "2026-12-31",
  "dates": [
   "2026-11-01",
@@ -64,7 +64,7 @@
    "pageDate": "2026-12-31",
    "count": 7,
    "error": null,
-   "checkedAt": "2026-12-31T00:38:02.603Z"
+   "checkedAt": "2026-12-31T02:26:33.683Z"
   },
   {
    "sourceId": "annuaire-gratuit",
@@ -75,7 +75,7 @@
    "pageDate": "2026-12-31",
    "count": 9,
    "error": null,
-   "checkedAt": "2026-12-31T00:38:02.603Z"
+   "checkedAt": "2026-12-31T02:26:33.683Z"
   },
   {
    "sourceId": "annuaire-gratuit",
@@ -86,7 +86,7 @@
    "pageDate": "2026-12-31",
    "count": 4,
    "error": null,
-   "checkedAt": "2026-12-31T00:38:02.603Z"
+   "checkedAt": "2026-12-31T02:26:33.683Z"
   },
   {
    "sourceId": "guidepharmacies",
@@ -97,7 +97,7 @@
    "pageDate": "2026-12-28",
    "count": 39,
    "error": null,
-   "checkedAt": "2026-12-31T00:38:02.603Z"
+   "checkedAt": "2026-12-31T02:26:33.683Z"
   },
   {
    "sourceId": "guidepharmacies",
@@ -108,7 +108,7 @@
    "pageDate": "2027-01-04",
    "count": 58,
    "error": null,
-   "checkedAt": "2026-12-31T00:38:02.603Z"
+   "checkedAt": "2026-12-31T02:26:33.683Z"
   },
   {
    "sourceId": "guidepharmacies",
@@ -119,7 +119,7 @@
    "pageDate": "2026-12-28",
    "count": 38,
    "error": null,
-   "checkedAt": "2026-12-31T00:38:02.603Z"
+   "checkedAt": "2026-12-31T02:26:33.683Z"
   },
   {
    "sourceId": "guidepharmacies",
@@ -130,7 +130,7 @@
    "pageDate": "2027-01-04",
    "count": 65,
    "error": null,
-   "checkedAt": "2026-12-31T00:38:02.603Z"
+   "checkedAt": "2026-12-31T02:26:33.683Z"
   },
   {
    "sourceId": "guidepharmacies",
@@ -141,7 +141,7 @@
    "pageDate": "2026-12-28",
    "count": 28,
    "error": null,
-   "checkedAt": "2026-12-31T00:38:02.603Z"
+   "checkedAt": "2026-12-31T02:26:33.683Z"
   },
   {
    "sourceId": "guidepharmacies",
@@ -152,7 +152,7 @@
    "pageDate": "2027-01-04",
    "count": 33,
    "error": null,
-   "checkedAt": "2026-12-31T00:38:02.603Z"
+   "checkedAt": "2026-12-31T02:26:33.683Z"
   }
  ],
  "connectors": [
