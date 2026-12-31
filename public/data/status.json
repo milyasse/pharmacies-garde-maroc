@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-31T12:07:58.098Z",
+ "generatedAt": "2026-12-31T15:41:05.662Z",
  "todayMorocco": "2026-12-31",
  "dates": [
   "2026-11-01",
@@ -64,7 +64,7 @@
    "pageDate": "2026-12-31",
    "count": 7,
    "error": null,
-   "checkedAt": "2026-12-31T12:07:58.098Z"
+   "checkedAt": "2026-12-31T15:41:05.662Z"
   },
   {
    "sourceId": "annuaire-gratuit",
@@ -75,7 +75,7 @@
    "pageDate": "2026-12-31",
    "count": 6,
    "error": null,
-   "checkedAt": "2026-12-31T12:07:58.098Z"
+   "checkedAt": "2026-12-31T15:41:05.662Z"
   },
   {
    "sourceId": "annuaire-gratuit",
@@ -86,7 +86,7 @@
    "pageDate": "2026-12-31",
    "count": 4,
    "error": null,
-   "checkedAt": "2026-12-31T12:07:58.098Z"
+   "checkedAt": "2026-12-31T15:41:05.662Z"
   },
   {
    "sourceId": "guidepharmacies",
@@ -97,7 +97,7 @@
    "pageDate": "2026-12-28",
    "count": 35,
    "error": null,
-   "checkedAt": "2026-12-31T12:07:58.098Z"
+   "checkedAt": "2026-12-31T15:41:05.662Z"
   },
   {
    "sourceId": "guidepharmacies",
@@ -108,7 +108,7 @@
    "pageDate": "2027-01-04",
    "count": 58,
    "error": null,
-   "checkedAt": "2026-12-31T12:07:58.098Z"
+   "checkedAt": "2026-12-31T15:41:05.662Z"
   },
   {
    "sourceId": "guidepharmacies",
@@ -119,7 +119,7 @@
    "pageDate": "2026-12-28",
    "count": 32,
    "error": null,
-   "checkedAt": "2026-12-31T12:07:58.098Z"
+   "checkedAt": "2026-12-31T15:41:05.662Z"
   },
   {
    "sourceId": "guidepharmacies",
@@ -130,7 +130,7 @@
    "pageDate": "2027-01-04",
    "count": 65,
    "error": null,
-   "checkedAt": "2026-12-31T12:07:58.098Z"
+   "checkedAt": "2026-12-31T15:41:05.662Z"
   },
   {
    "sourceId": "guidepharmacies",
@@ -139,9 +139,9 @@
    "url": "https://www.guidepharmacies.ma/pharmacies-de-garde/temara.html",
    "ok": true,
    "pageDate": "2026-12-28",
-   "count": 26,
+   "count": 27,
    "error": null,
-   "checkedAt": "2026-12-31T12:07:58.098Z"
+   "checkedAt": "2026-12-31T15:41:05.662Z"
   },
   {
    "sourceId": "guidepharmacies",
@@ -152,7 +152,7 @@
    "pageDate": "2027-01-04",
    "count": 33,
    "error": null,
-   "checkedAt": "2026-12-31T12:07:58.098Z"
+   "checkedAt": "2026-12-31T15:41:05.662Z"
   }
  ],
  "connectors": [
