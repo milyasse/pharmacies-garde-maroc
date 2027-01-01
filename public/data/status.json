@@ -1,5 +1,5 @@
 {
- "generatedAt": "2027-01-01T12:34:46.771Z",
+ "generatedAt": "2027-01-01T16:00:22.035Z",
  "todayMorocco": "2027-01-01",
  "dates": [
   "2026-11-02",
@@ -63,7 +63,7 @@
    "pageDate": "2027-01-01",
    "count": 0,
    "error": "Aucune pharmacie extraite : la structure de la page a peut-être changé.",
-   "checkedAt": "2027-01-01T12:34:46.771Z"
+   "checkedAt": "2027-01-01T16:00:22.035Z"
   },
   {
    "sourceId": "annuaire-gratuit",
@@ -74,7 +74,7 @@
    "pageDate": "2027-01-01",
    "count": 6,
    "error": null,
-   "checkedAt": "2027-01-01T12:34:46.771Z"
+   "checkedAt": "2027-01-01T16:00:22.035Z"
   },
   {
    "sourceId": "annuaire-gratuit",
@@ -85,7 +85,7 @@
    "pageDate": "2027-01-01",
    "count": 4,
    "error": null,
-   "checkedAt": "2027-01-01T12:34:46.771Z"
+   "checkedAt": "2027-01-01T16:00:22.035Z"
   },
   {
    "sourceId": "guidepharmacies",
@@ -96,7 +96,7 @@
    "pageDate": null,
    "count": 0,
    "error": "Planning illisible : la structure de la page a peut-être changé.",
-   "checkedAt": "2027-01-01T12:34:46.771Z"
+   "checkedAt": "2027-01-01T16:00:22.035Z"
   },
   {
    "sourceId": "guidepharmacies",
@@ -107,7 +107,7 @@
    "pageDate": null,
    "count": 0,
    "error": "Planning illisible : la structure de la page a peut-être changé.",
-   "checkedAt": "2027-01-01T12:34:46.771Z"
+   "checkedAt": "2027-01-01T16:00:22.035Z"
   },
   {
    "sourceId": "guidepharmacies",
@@ -118,7 +118,7 @@
    "pageDate": null,
    "count": 0,
    "error": "Planning illisible : la structure de la page a peut-être changé.",
-   "checkedAt": "2027-01-01T12:34:46.771Z"
+   "checkedAt": "2027-01-01T16:00:22.035Z"
   },
   {
    "sourceId": "guidepharmacies",
@@ -129,7 +129,7 @@
    "pageDate": null,
    "count": 0,
    "error": "Planning illisible : la structure de la page a peut-être changé.",
-   "checkedAt": "2027-01-01T12:34:46.771Z"
+   "checkedAt": "2027-01-01T16:00:22.035Z"
   },
   {
    "sourceId": "guidepharmacies",
@@ -140,7 +140,7 @@
    "pageDate": null,
    "count": 0,
    "error": "Planning illisible : la structure de la page a peut-être changé.",
-   "checkedAt": "2027-01-01T12:34:46.771Z"
+   "checkedAt": "2027-01-01T16:00:22.035Z"
   },
   {
    "sourceId": "guidepharmacies",
@@ -151,7 +151,7 @@
    "pageDate": null,
    "count": 0,
    "error": "Planning illisible : la structure de la page a peut-être changé.",
-   "checkedAt": "2027-01-01T12:34:46.771Z"
+   "checkedAt": "2027-01-01T16:00:22.035Z"
   }
  ],
  "connectors": [
