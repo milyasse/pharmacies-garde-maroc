@@ -1,6 +1,6 @@
 {
  "date": "2026-12-31",
- "generatedAt": "2026-12-31T20:51:54.425Z",
+ "generatedAt": "2027-01-01T00:54:17.443Z",
  "records": [
   {
    "id": "rabat-hikma",
@@ -14,8 +14,8 @@
    "phone": "+212537293392",
    "dutyDate": "2026-12-31",
    "dutyType": "day",
-   "dutyLabel": "Yacoub El Mansour (9h à 00h00)",
-   "hoursText": "9h-24h",
+   "dutyLabel": "Garde de jour",
+   "hoursText": "9h-23h",
    "dutyStartDate": "2026-12-31",
    "dutyEndDate": "2026-12-31",
    "sources": [
@@ -39,15 +39,15 @@
      "sourceName": "annuaire-gratuit.ma",
      "sourceUrl": "https://www.annuaire-gratuit.ma/pharmacies/pharmacie-al-hikma-s237804.html",
      "listingUrl": "https://www.annuaire-gratuit.ma/pharmacie-garde-rabat.html",
-     "sourcePublishedAt": "2026-12-31",
-     "lastCheckedAt": "2026-12-31T20:51:54.425Z",
+     "sourcePublishedAt": "2027-01-01",
+     "lastCheckedAt": "2027-01-01T00:54:17.443Z",
      "historyMatch": {
       "start": "2026-12-31",
       "end": "2027-01-01",
       "label": "Garde Jour"
      },
-     "dutyType": null,
-     "dutyLabel": null
+     "dutyType": "day",
+     "dutyLabel": "Garde de jour"
     }
    ],
    "verificationStatus": "confirmed",
@@ -66,8 +66,8 @@
    "phone": "+212537290998",
    "dutyDate": "2026-12-31",
    "dutyType": "day",
-   "dutyLabel": "Yacoub El Mansour (9h à 00h00)",
-   "hoursText": "9h-24h",
+   "dutyLabel": "Garde de jour",
+   "hoursText": "9h-23h",
    "dutyStartDate": "2026-12-31",
    "dutyEndDate": "2026-12-31",
    "sources": [
@@ -91,15 +91,15 @@
      "sourceName": "annuaire-gratuit.ma",
      "sourceUrl": "https://www.annuaire-gratuit.ma/pharmacies/pharmacie-chbanat-s142176.html",
      "listingUrl": "https://www.annuaire-gratuit.ma/pharmacie-garde-rabat.html",
-     "sourcePublishedAt": "2026-12-31",
-     "lastCheckedAt": "2026-12-31T20:51:54.425Z",
+     "sourcePublishedAt": "2027-01-01",
+     "lastCheckedAt": "2027-01-01T00:54:17.443Z",
      "historyMatch": {
       "start": "2026-12-31",
       "end": "2027-01-01",
       "label": "Garde Jour"
      },
-     "dutyType": null,
-     "dutyLabel": null
+     "dutyType": "day",
+     "dutyLabel": "Garde de jour"
     }
    ],
    "verificationStatus": "confirmed",
@@ -129,7 +129,7 @@
      "sourceUrl": "https://www.guidepharmacies.ma/pharmacies-de-garde/rabat/pharmacie-de-la-resistance-24h.html",
      "listingUrl": "https://www.guidepharmacies.ma/pharmacies-de-garde/rabat.html",
      "sourcePublishedAt": "2026-12-28",
-     "lastCheckedAt": "2026-12-31T20:51:54.425Z",
+     "lastCheckedAt": "2027-01-01T00:54:17.443Z",
      "historyMatch": {
       "start": "2026-12-31",
       "end": "2027-01-01",
@@ -143,8 +143,8 @@
      "sourceName": "annuaire-gratuit.ma",
      "sourceUrl": "https://www.annuaire-gratuit.ma/pharmacies/pharmacie-de-la-resistance-s237410.html",
      "listingUrl": "https://www.annuaire-gratuit.ma/pharmacie-garde-rabat.html",
-     "sourcePublishedAt": "2026-12-31",
-     "lastCheckedAt": "2026-12-31T20:51:54.425Z",
+     "sourcePublishedAt": "2027-01-01",
+     "lastCheckedAt": "2027-01-01T00:54:17.443Z",
      "historyMatch": {
       "start": "2026-12-31",
       "end": "2027-01-01",
@@ -181,7 +181,7 @@
      "sourceUrl": "https://www.guidepharmacies.ma/pharmacies-de-garde/rabat/pharmacie-galien.html",
      "listingUrl": "https://www.guidepharmacies.ma/pharmacies-de-garde/rabat.html",
      "sourcePublishedAt": "2026-12-28",
-     "lastCheckedAt": "2026-12-31T20:51:54.425Z",
+     "lastCheckedAt": "2027-01-01T00:54:17.443Z",
      "historyMatch": {
       "start": "2026-12-31",
       "end": "2027-01-01",
@@ -195,8 +195,8 @@
      "sourceName": "annuaire-gratuit.ma",
      "sourceUrl": "https://www.annuaire-gratuit.ma/pharmacies/pharmacie-galien-s237415.html",
      "listingUrl": "https://www.annuaire-gratuit.ma/pharmacie-garde-rabat.html",
-     "sourcePublishedAt": "2026-12-31",
-     "lastCheckedAt": "2026-12-31T20:51:54.425Z",
+     "sourcePublishedAt": "2027-01-01",
+     "lastCheckedAt": "2027-01-01T00:54:17.443Z",
      "historyMatch": {
       "start": "2026-12-31",
       "end": "2027-01-01",
@@ -233,7 +233,7 @@
      "sourceUrl": "https://www.guidepharmacies.ma/pharmacies-de-garde/rabat/pharmacie-les-colonnes-24h.html",
      "listingUrl": "https://www.guidepharmacies.ma/pharmacies-de-garde/rabat.html",
      "sourcePublishedAt": "2026-12-28",
-     "lastCheckedAt": "2026-12-31T20:51:54.425Z",
+     "lastCheckedAt": "2027-01-01T00:54:17.443Z",
      "historyMatch": {
       "start": "2026-12-31",
       "end": "2027-01-01",
@@ -247,8 +247,8 @@
      "sourceName": "annuaire-gratuit.ma",
      "sourceUrl": "https://www.annuaire-gratuit.ma/pharmacies/pharmacie-les-colonnes-s157702.html",
      "listingUrl": "https://www.annuaire-gratuit.ma/pharmacie-garde-rabat.html",
-     "sourcePublishedAt": "2026-12-31",
-     "lastCheckedAt": "2026-12-31T20:51:54.425Z",
+     "sourcePublishedAt": "2027-01-01",
+     "lastCheckedAt": "2027-01-01T00:54:17.443Z",
      "historyMatch": {
       "start": "2026-12-31",
       "end": "2027-01-01",
@@ -285,7 +285,7 @@
      "sourceUrl": "https://www.guidepharmacies.ma/pharmacies-de-garde/rabat/pharmacie-relais-des-medecins.html",
      "listingUrl": "https://www.guidepharmacies.ma/pharmacies-de-garde/rabat.html",
      "sourcePublishedAt": "2026-12-28",
-     "lastCheckedAt": "2026-12-31T20:51:54.425Z",
+     "lastCheckedAt": "2027-01-01T00:54:17.443Z",
      "historyMatch": {
       "start": "2026-12-31",
       "end": "2027-01-01",
@@ -299,8 +299,8 @@
      "sourceName": "annuaire-gratuit.ma",
      "sourceUrl": "https://www.annuaire-gratuit.ma/pharmacies/pharmacie-relais-des-medecins-s241378.html",
      "listingUrl": "https://www.annuaire-gratuit.ma/pharmacie-garde-rabat.html",
-     "sourcePublishedAt": "2026-12-31",
-     "lastCheckedAt": "2026-12-31T20:51:54.425Z",
+     "sourcePublishedAt": "2027-01-01",
+     "lastCheckedAt": "2027-01-01T00:54:17.443Z",
      "historyMatch": {
       "start": "2026-12-31",
       "end": "2027-01-01",
@@ -337,7 +337,7 @@
      "sourceUrl": "https://www.guidepharmacies.ma/pharmacies-de-garde/rabat/pharmacie-tansift.html",
      "listingUrl": "https://www.guidepharmacies.ma/pharmacies-de-garde/rabat.html",
      "sourcePublishedAt": "2026-12-28",
-     "lastCheckedAt": "2026-12-31T20:51:54.425Z",
+     "lastCheckedAt": "2027-01-01T00:54:17.443Z",
      "historyMatch": {
       "start": "2026-12-31",
       "end": "2027-01-01",
@@ -351,8 +351,8 @@
      "sourceName": "annuaire-gratuit.ma",
      "sourceUrl": "https://www.annuaire-gratuit.ma/pharmacies/pharmacie-tansift-s237635.html",
      "listingUrl": "https://www.annuaire-gratuit.ma/pharmacie-garde-rabat.html",
-     "sourcePublishedAt": "2026-12-31",
-     "lastCheckedAt": "2026-12-31T20:51:54.425Z",
+     "sourcePublishedAt": "2027-01-01",
+     "lastCheckedAt": "2027-01-01T00:54:17.443Z",
      "historyMatch": {
       "start": "2026-12-31",
       "end": "2027-01-01",
@@ -378,8 +378,8 @@
    "phone": "+212537780777",
    "dutyDate": "2026-12-31",
    "dutyType": "day",
-   "dutyLabel": "Bettana (9h à 00h00)",
-   "hoursText": "9h-24h",
+   "dutyLabel": "Garde de jour",
+   "hoursText": "9h-23h",
    "dutyStartDate": "2026-12-31",
    "dutyEndDate": "2026-12-31",
    "sources": [
@@ -403,15 +403,15 @@
      "sourceName": "annuaire-gratuit.ma",
      "sourceUrl": "https://www.annuaire-gratuit.ma/pharmacies/pharmacie-al-omrane-s250921.html",
      "listingUrl": "https://www.annuaire-gratuit.ma/pharmacie-garde-sale.html",
-     "sourcePublishedAt": "2026-12-31",
-     "lastCheckedAt": "2026-12-31T20:51:54.425Z",
+     "sourcePublishedAt": "2027-01-01",
+     "lastCheckedAt": "2027-01-01T00:54:17.443Z",
      "historyMatch": {
       "start": "2026-12-31",
       "end": "2027-01-01",
       "label": "Garde Jour"
      },
-     "dutyType": null,
-     "dutyLabel": null
+     "dutyType": "day",
+     "dutyLabel": "Garde de jour"
     }
    ],
    "verificationStatus": "confirmed",
@@ -441,7 +441,7 @@
      "sourceUrl": "https://www.guidepharmacies.ma/pharmacies-de-garde/sale/pharmacie-amzar-dim.html",
      "listingUrl": "https://www.guidepharmacies.ma/pharmacies-de-garde/sale.html",
      "sourcePublishedAt": "2026-12-28",
-     "lastCheckedAt": "2026-12-31T20:51:54.425Z",
+     "lastCheckedAt": "2027-01-01T00:54:17.443Z",
      "historyMatch": {
       "start": "2026-12-31",
       "end": "2027-01-01",
@@ -469,8 +469,8 @@
    "phone": "+212661406943",
    "dutyDate": "2026-12-31",
    "dutyType": "day",
-   "dutyLabel": "Al Mohit Abouab Sala (9h à 00h00)",
-   "hoursText": "9h-24h",
+   "dutyLabel": "Garde de jour",
+   "hoursText": "9h-23h",
    "dutyStartDate": "2026-12-31",
    "dutyEndDate": "2026-12-31",
    "sources": [
@@ -494,15 +494,15 @@
      "sourceName": "annuaire-gratuit.ma",
      "sourceUrl": "https://www.annuaire-gratuit.ma/pharmacies/pharmacie-baassine-s254347.html",
      "listingUrl": "https://www.annuaire-gratuit.ma/pharmacie-garde-sale.html",
-     "sourcePublishedAt": "2026-12-31",
-     "lastCheckedAt": "2026-12-31T20:51:54.425Z",
+     "sourcePublishedAt": "2027-01-01",
+     "lastCheckedAt": "2027-01-01T00:54:17.443Z",
      "historyMatch": {
       "start": "2026-12-31",
       "end": "2027-01-01",
       "label": "Garde Jour"
      },
-     "dutyType": null,
-     "dutyLabel": null
+     "dutyType": "day",
+     "dutyLabel": "Garde de jour"
     }
    ],
    "verificationStatus": "confirmed",
@@ -532,7 +532,7 @@
      "sourceUrl": "https://www.guidepharmacies.ma/pharmacies-de-garde/sale/pharmacie-belhaj.html",
      "listingUrl": "https://www.guidepharmacies.ma/pharmacies-de-garde/sale.html",
      "sourcePublishedAt": "2026-12-28",
-     "lastCheckedAt": "2026-12-31T20:51:54.425Z",
+     "lastCheckedAt": "2027-01-01T00:54:17.443Z",
      "historyMatch": {
       "start": "2026-12-31",
       "end": "2027-01-01",
@@ -546,8 +546,8 @@
      "sourceName": "annuaire-gratuit.ma",
      "sourceUrl": "https://www.annuaire-gratuit.ma/pharmacies/pharmacie-belhaj-s238098.html",
      "listingUrl": "https://www.annuaire-gratuit.ma/pharmacie-garde-sale.html",
-     "sourcePublishedAt": "2026-12-31",
-     "lastCheckedAt": "2026-12-31T20:51:54.425Z",
+     "sourcePublishedAt": "2027-01-01",
+     "lastCheckedAt": "2027-01-01T00:54:17.443Z",
      "historyMatch": {
       "start": "2026-12-31",
       "end": "2027-01-01",
@@ -573,8 +573,8 @@
    "phone": "+212537534524",
    "dutyDate": "2026-12-31",
    "dutyType": "day",
-   "dutyLabel": "Sala El Jadida (9h à 00h00)",
-   "hoursText": "9h-24h",
+   "dutyLabel": "Garde de jour",
+   "hoursText": "9h-23h",
    "dutyStartDate": "2026-12-31",
    "dutyEndDate": "2026-12-31",
    "sources": [
@@ -598,15 +598,15 @@
      "sourceName": "annuaire-gratuit.ma",
      "sourceUrl": "https://www.annuaire-gratuit.ma/pharmacies/pharmacie-du-bouregreg-s236242.html",
      "listingUrl": "https://www.annuaire-gratuit.ma/pharmacie-garde-sale.html",
-     "sourcePublishedAt": "2026-12-31",
-     "lastCheckedAt": "2026-12-31T20:51:54.425Z",
+     "sourcePublishedAt": "2027-01-01",
+     "lastCheckedAt": "2027-01-01T00:54:17.443Z",
      "historyMatch": {
       "start": "2026-12-31",
       "end": "2027-01-01",
       "label": "Garde Jour"
      },
-     "dutyType": null,
-     "dutyLabel": null
+     "dutyType": "day",
+     "dutyLabel": "Garde de jour"
     }
    ],
    "verificationStatus": "confirmed",
@@ -636,7 +636,7 @@
      "sourceUrl": "https://www.guidepharmacies.ma/pharmacies-de-garde/sale/pharmacie-essania.html",
      "listingUrl": "https://www.guidepharmacies.ma/pharmacies-de-garde/sale.html",
      "sourcePublishedAt": "2026-12-28",
-     "lastCheckedAt": "2026-12-31T20:51:54.425Z",
+     "lastCheckedAt": "2027-01-01T00:54:17.443Z",
      "historyMatch": {
       "start": "2026-12-31",
       "end": "2027-01-01",
@@ -650,8 +650,8 @@
      "sourceName": "annuaire-gratuit.ma",
      "sourceUrl": "https://www.annuaire-gratuit.ma/pharmacies/pharmacie-essania-s237808.html",
      "listingUrl": "https://www.annuaire-gratuit.ma/pharmacie-garde-sale.html",
-     "sourcePublishedAt": "2026-12-31",
-     "lastCheckedAt": "2026-12-31T20:51:54.425Z",
+     "sourcePublishedAt": "2027-01-01",
+     "lastCheckedAt": "2027-01-01T00:54:17.443Z",
      "historyMatch": {
       "start": "2026-12-31",
       "end": "2027-01-01",
@@ -727,7 +727,7 @@
      "sourceUrl": "https://www.guidepharmacies.ma/pharmacies-de-garde/sale/pharmacie-oum-salma.html",
      "listingUrl": "https://www.guidepharmacies.ma/pharmacies-de-garde/sale.html",
      "sourcePublishedAt": "2026-12-28",
-     "lastCheckedAt": "2026-12-31T20:51:54.425Z",
+     "lastCheckedAt": "2027-01-01T00:54:17.443Z",
      "historyMatch": {
       "start": "2026-12-31",
       "end": "2027-01-01",
@@ -741,8 +741,8 @@
      "sourceName": "annuaire-gratuit.ma",
      "sourceUrl": "https://www.annuaire-gratuit.ma/pharmacies/pharmacie-oum-salma-s244021.html",
      "listingUrl": "https://www.annuaire-gratuit.ma/pharmacie-garde-sale.html",
-     "sourcePublishedAt": "2026-12-31",
-     "lastCheckedAt": "2026-12-31T20:51:54.425Z",
+     "sourcePublishedAt": "2027-01-01",
+     "lastCheckedAt": "2027-01-01T00:54:17.443Z",
      "historyMatch": {
       "start": "2026-12-31",
       "end": "2027-01-01",
@@ -779,7 +779,7 @@
      "sourceUrl": "https://www.guidepharmacies.ma/pharmacies-de-garde/ain-aouda/pharmacie-ali.html",
      "listingUrl": "https://www.guidepharmacies.ma/pharmacies-de-garde/temara.html",
      "sourcePublishedAt": "2026-12-28",
-     "lastCheckedAt": "2026-12-31T20:51:54.425Z",
+     "lastCheckedAt": "2027-01-01T00:54:17.443Z",
      "historyMatch": {
       "start": "2026-12-31",
       "end": "2026-12-31",
@@ -793,8 +793,8 @@
      "sourceName": "annuaire-gratuit.ma",
      "sourceUrl": "https://www.annuaire-gratuit.ma/pharmacies/pharmacie-ali-s238872.html",
      "listingUrl": "https://www.annuaire-gratuit.ma/pharmacie-garde-temara.html",
-     "sourcePublishedAt": "2026-12-31",
-     "lastCheckedAt": "2026-12-31T20:51:54.425Z",
+     "sourcePublishedAt": "2027-01-01",
+     "lastCheckedAt": "2027-01-01T00:54:17.443Z",
      "historyMatch": {
       "start": "2026-12-31",
       "end": "2027-01-01",
@@ -831,7 +831,7 @@
      "sourceUrl": "https://www.guidepharmacies.ma/pharmacies-de-garde/ain-aouda/pharmacie-essalama.html",
      "listingUrl": "https://www.guidepharmacies.ma/pharmacies-de-garde/temara.html",
      "sourcePublishedAt": "2026-12-28",
-     "lastCheckedAt": "2026-12-31T20:51:54.425Z",
+     "lastCheckedAt": "2027-01-01T00:54:17.443Z",
      "historyMatch": {
       "start": "2026-12-31",
       "end": "2026-12-31",
@@ -845,8 +845,8 @@
      "sourceName": "annuaire-gratuit.ma",
      "sourceUrl": "https://www.annuaire-gratuit.ma/pharmacies/pharmacie-essalama-s139000.html",
      "listingUrl": "https://www.annuaire-gratuit.ma/pharmacie-garde-temara.html",
-     "sourcePublishedAt": "2026-12-31",
-     "lastCheckedAt": "2026-12-31T20:51:54.425Z",
+     "sourcePublishedAt": "2027-01-01",
+     "lastCheckedAt": "2027-01-01T00:54:17.443Z",
      "historyMatch": {
       "start": "2026-12-31",
       "end": "2027-01-01",
@@ -872,8 +872,8 @@
    "phone": "+212537614550",
    "dutyDate": "2026-12-31",
    "dutyType": "day",
-   "dutyLabel": "Oulad Mtaâ (9h00 à 00h00)",
-   "hoursText": "9h-24h",
+   "dutyLabel": "Garde de jour",
+   "hoursText": "9h-23h",
    "dutyStartDate": "2026-12-31",
    "dutyEndDate": "2026-12-31",
    "sources": [
@@ -891,13 +891,26 @@
      },
      "dutyType": "day",
      "dutyLabel": "Oulad Mtaâ (9h00 à 00h00)"
+    },
+    {
+     "sourceId": "annuaire-gratuit",
+     "sourceName": "annuaire-gratuit.ma",
+     "sourceUrl": "https://www.annuaire-gratuit.ma/pharmacies/pharmacie-jardins-des-oudayas-s236257.html",
+     "listingUrl": "https://www.annuaire-gratuit.ma/pharmacie-garde-temara.html",
+     "sourcePublishedAt": "2027-01-01",
+     "lastCheckedAt": "2027-01-01T00:54:17.443Z",
+     "historyMatch": {
+      "start": "2026-12-31",
+      "end": "2027-01-01",
+      "label": "Garde Jour"
+     },
+     "dutyType": "day",
+     "dutyLabel": "Garde de jour"
     }
    ],
    "verificationStatus": "confirmed",
-   "confidenceLevel": "low",
-   "notes": [
-    "Garde publiée dans le planning hebdomadaire de la source."
-   ]
+   "confidenceLevel": "high",
+   "notes": []
   },
   {
    "id": "temara-miramar",
@@ -922,7 +935,7 @@
      "sourceUrl": "https://www.guidepharmacies.ma/pharmacies-de-garde/ain-aouda/pharmacie-miramar-dim.html",
      "listingUrl": "https://www.guidepharmacies.ma/pharmacies-de-garde/temara.html",
      "sourcePublishedAt": "2026-12-28",
-     "lastCheckedAt": "2026-12-31T20:51:54.425Z",
+     "lastCheckedAt": "2027-01-01T00:54:17.443Z",
      "historyMatch": {
       "start": "2026-12-31",
       "end": "2027-01-01",
@@ -950,7 +963,7 @@
    "phone": "+212537561813",
    "dutyDate": "2026-12-31",
    "dutyType": "day",
-   "dutyLabel": "El Guich Oudaya (9h à 23h00)",
+   "dutyLabel": "Garde de jour",
    "hoursText": "9h-23h",
    "dutyStartDate": "2026-12-31",
    "dutyEndDate": "2026-12-31",
@@ -969,13 +982,26 @@
      },
      "dutyType": "day",
      "dutyLabel": "El Guich Oudaya (9h à 23h00)"
+    },
+    {
+     "sourceId": "annuaire-gratuit",
+     "sourceName": "annuaire-gratuit.ma",
+     "sourceUrl": "https://www.annuaire-gratuit.ma/pharmacies/pharmacie-rim-s241532.html",
+     "listingUrl": "https://www.annuaire-gratuit.ma/pharmacie-garde-temara.html",
+     "sourcePublishedAt": "2027-01-01",
+     "lastCheckedAt": "2027-01-01T00:54:17.443Z",
+     "historyMatch": {
+      "start": "2026-12-31",
+      "end": "2027-01-01",
+      "label": "Garde Jour"
+     },
+     "dutyType": "day",
+     "dutyLabel": "Garde de jour"
     }
    ],
    "verificationStatus": "confirmed",
-   "confidenceLevel": "low",
-   "notes": [
-    "Garde publiée dans le planning hebdomadaire de la source."
-   ]
+   "confidenceLevel": "high",
+   "notes": []
   }
  ]
 }
