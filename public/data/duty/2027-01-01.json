@@ -1,6 +1,6 @@
 {
  "date": "2027-01-01",
- "generatedAt": "2027-01-02T02:36:15.441Z",
+ "generatedAt": "2027-01-02T11:17:05.632Z",
  "records": [
   {
    "id": "rabat-anasse",
@@ -612,7 +612,7 @@
    "phone": "+212537800874",
    "dutyDate": "2027-01-01",
    "dutyType": "continuous",
-   "dutyLabel": "EL Karia & My Ismail 24h/24h",
+   "dutyLabel": "Ouvert 24h/24",
    "hoursText": "24h/24",
    "dutyStartDate": "2027-01-01",
    "dutyEndDate": "2027-01-02",
@@ -638,7 +638,7 @@
      "sourceUrl": "https://www.annuaire-gratuit.ma/pharmacies/pharmacie-moulay-ismail-s241897.html",
      "listingUrl": "https://www.annuaire-gratuit.ma/pharmacie-garde-sale.html",
      "sourcePublishedAt": "2027-01-02",
-     "lastCheckedAt": "2027-01-02T02:36:15.441Z",
+     "lastCheckedAt": "2027-01-02T11:17:05.632Z",
      "historyMatch": {
       "start": "2027-01-01",
       "end": "2027-01-02",
@@ -742,14 +742,14 @@
      "sourceUrl": "https://www.annuaire-gratuit.ma/pharmacies/pharmacie-dakar-s241188.html",
      "listingUrl": "https://www.annuaire-gratuit.ma/pharmacie-garde-temara.html",
      "sourcePublishedAt": "2027-01-02",
-     "lastCheckedAt": "2027-01-02T02:36:15.441Z",
+     "lastCheckedAt": "2027-01-02T11:17:05.632Z",
      "historyMatch": {
       "start": "2027-01-01",
       "end": "2027-01-02",
       "label": "Garde Jour et Nuit"
      },
-     "dutyType": "continuous",
-     "dutyLabel": "Ouvert 24h/24"
+     "dutyType": null,
+     "dutyLabel": null
     }
    ],
    "verificationStatus": "confirmed",

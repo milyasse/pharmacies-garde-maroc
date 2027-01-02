@@ -1,6 +1,6 @@
 {
  "date": "2027-01-06",
- "generatedAt": "2027-01-02T02:36:15.441Z",
+ "generatedAt": "2027-01-02T11:17:05.632Z",
  "records": [
   {
    "id": "rabat-khawarizmi",
@@ -8,9 +8,9 @@
    "address": "N°1180 Avenue El Menzeh Hay El Menzeh C.Y.M",
    "city": "rabat",
    "district": "Yacoub El Mansour",
-   "latitude": 33.984,
-   "longitude": -6.876,
-   "coordinatesSource": "district",
+   "latitude": 33.9731045,
+   "longitude": -6.8945851,
+   "coordinatesSource": "source",
    "phone": "+212537791179",
    "dutyDate": "2027-01-06",
    "dutyType": "day",
@@ -25,7 +25,7 @@
      "sourceUrl": "https://www.guidepharmacies.ma/pharmacies-de-garde/rabat/pharmacie-al-khawarizmi-24h.html",
      "listingUrl": "https://www.guidepharmacies.ma/pharmacies-de-garde/rabat.html?date=2027-01-04",
      "sourcePublishedAt": "2027-01-04",
-     "lastCheckedAt": "2027-01-02T02:36:15.441Z",
+     "lastCheckedAt": "2027-01-02T11:17:05.632Z",
      "historyMatch": {
       "start": "2027-01-06",
       "end": "2027-01-06",
@@ -64,7 +64,7 @@
      "sourceUrl": "https://www.guidepharmacies.ma/pharmacies-de-garde/rabat/pharmacie-descartes.html",
      "listingUrl": "https://www.guidepharmacies.ma/pharmacies-de-garde/rabat.html?date=2027-01-04",
      "sourcePublishedAt": "2027-01-04",
-     "lastCheckedAt": "2027-01-02T02:36:15.441Z",
+     "lastCheckedAt": "2027-01-02T11:17:05.632Z",
      "historyMatch": {
       "start": "2027-01-06",
       "end": "2027-01-07",
@@ -103,7 +103,7 @@
      "sourceUrl": "https://www.guidepharmacies.ma/pharmacies-de-garde/rabat/pharmacie-du-mausolee-00h.html",
      "listingUrl": "https://www.guidepharmacies.ma/pharmacies-de-garde/rabat.html?date=2027-01-04",
      "sourcePublishedAt": "2027-01-04",
-     "lastCheckedAt": "2027-01-02T02:36:15.441Z",
+     "lastCheckedAt": "2027-01-02T11:17:05.632Z",
      "historyMatch": {
       "start": "2027-01-06",
       "end": "2027-01-06",
@@ -142,7 +142,7 @@
      "sourceUrl": "https://www.guidepharmacies.ma/pharmacies-de-garde/rabat/pharmacie-du-minaret-24h.html",
      "listingUrl": "https://www.guidepharmacies.ma/pharmacies-de-garde/rabat.html?date=2027-01-04",
      "sourcePublishedAt": "2027-01-04",
-     "lastCheckedAt": "2027-01-02T02:36:15.441Z",
+     "lastCheckedAt": "2027-01-02T11:17:05.632Z",
      "historyMatch": {
       "start": "2027-01-06",
       "end": "2027-01-07",
@@ -164,9 +164,9 @@
    "address": "19,Bloc C Av Al Kifah Al Kamra, En face la Gare routière Kamra",
    "city": "rabat",
    "district": "Yacoub El Mansour",
-   "latitude": 33.984,
-   "longitude": -6.876,
-   "coordinatesSource": "district",
+   "latitude": 33.9915191,
+   "longitude": -6.8680917,
+   "coordinatesSource": "source",
    "phone": "+212537695523",
    "dutyDate": "2027-01-06",
    "dutyType": "day",
@@ -181,7 +181,7 @@
      "sourceUrl": "https://www.guidepharmacies.ma/pharmacies-de-garde/rabat/pharmacie-ibn-zohr-dim.html",
      "listingUrl": "https://www.guidepharmacies.ma/pharmacies-de-garde/rabat.html?date=2027-01-04",
      "sourcePublishedAt": "2027-01-04",
-     "lastCheckedAt": "2027-01-02T02:36:15.441Z",
+     "lastCheckedAt": "2027-01-02T11:17:05.632Z",
      "historyMatch": {
       "start": "2027-01-06",
       "end": "2027-01-06",
@@ -220,7 +220,7 @@
      "sourceUrl": "https://www.guidepharmacies.ma/pharmacies-de-garde/rabat/pharmacie-mecca.html",
      "listingUrl": "https://www.guidepharmacies.ma/pharmacies-de-garde/rabat.html?date=2027-01-04",
      "sourcePublishedAt": "2027-01-04",
-     "lastCheckedAt": "2027-01-02T02:36:15.441Z",
+     "lastCheckedAt": "2027-01-02T11:17:05.632Z",
      "historyMatch": {
       "start": "2027-01-06",
       "end": "2027-01-07",
@@ -242,9 +242,9 @@
    "address": "Avenue My Abdellah, Centre commercial AL MAÂRID Etage I",
    "city": "sale",
    "district": "Sala El Jadida",
-   "latitude": 34.001557,
-   "longitude": -6.74659,
-   "coordinatesSource": "district",
+   "latitude": 33.9999462,
+   "longitude": -6.7452248,
+   "coordinatesSource": "source",
    "phone": "+212537534950",
    "dutyDate": "2027-01-06",
    "dutyType": "continuous",
@@ -259,7 +259,7 @@
      "sourceUrl": "https://www.guidepharmacies.ma/pharmacies-de-garde/sale/pharmacie-al-maarid-24h-dim.html",
      "listingUrl": "https://www.guidepharmacies.ma/pharmacies-de-garde/sale.html?date=2027-01-04",
      "sourcePublishedAt": "2027-01-04",
-     "lastCheckedAt": "2027-01-02T02:36:15.441Z",
+     "lastCheckedAt": "2027-01-02T11:17:05.632Z",
      "historyMatch": {
       "start": "2027-01-06",
       "end": "2027-01-07",
@@ -298,7 +298,7 @@
      "sourceUrl": "https://www.guidepharmacies.ma/pharmacies-de-garde/sale/pharmacie-amina-24h.html",
      "listingUrl": "https://www.guidepharmacies.ma/pharmacies-de-garde/sale.html?date=2027-01-04",
      "sourcePublishedAt": "2027-01-04",
-     "lastCheckedAt": "2027-01-02T02:36:15.441Z",
+     "lastCheckedAt": "2027-01-02T11:17:05.632Z",
      "historyMatch": {
       "start": "2027-01-06",
       "end": "2027-01-07",
@@ -337,7 +337,7 @@
      "sourceUrl": "https://www.guidepharmacies.ma/pharmacies-de-garde/sale/pharmacie-az-zahra.html",
      "listingUrl": "https://www.guidepharmacies.ma/pharmacies-de-garde/sale.html?date=2027-01-04",
      "sourcePublishedAt": "2027-01-04",
-     "lastCheckedAt": "2027-01-02T02:36:15.441Z",
+     "lastCheckedAt": "2027-01-02T11:17:05.632Z",
      "historyMatch": {
       "start": "2027-01-06",
       "end": "2027-01-07",
@@ -376,7 +376,7 @@
      "sourceUrl": "https://www.guidepharmacies.ma/pharmacies-de-garde/sale/pharmacie-des-hopitaux.html",
      "listingUrl": "https://www.guidepharmacies.ma/pharmacies-de-garde/sale.html?date=2027-01-04",
      "sourcePublishedAt": "2027-01-04",
-     "lastCheckedAt": "2027-01-02T02:36:15.441Z",
+     "lastCheckedAt": "2027-01-02T11:17:05.632Z",
      "historyMatch": {
       "start": "2027-01-06",
       "end": "2027-01-07",
@@ -415,7 +415,7 @@
      "sourceUrl": "https://www.guidepharmacies.ma/pharmacies-de-garde/sale/pharmacie-ennaciri-abouab-sala.html",
      "listingUrl": "https://www.guidepharmacies.ma/pharmacies-de-garde/sale.html?date=2027-01-04",
      "sourcePublishedAt": "2027-01-04",
-     "lastCheckedAt": "2027-01-02T02:36:15.441Z",
+     "lastCheckedAt": "2027-01-02T11:17:05.632Z",
      "historyMatch": {
       "start": "2027-01-06",
       "end": "2027-01-07",
@@ -454,7 +454,7 @@
      "sourceUrl": "https://www.guidepharmacies.ma/pharmacies-de-garde/sale/pharmacie-ibn-al-baytar.html",
      "listingUrl": "https://www.guidepharmacies.ma/pharmacies-de-garde/sale.html?date=2027-01-04",
      "sourcePublishedAt": "2027-01-04",
-     "lastCheckedAt": "2027-01-02T02:36:15.441Z",
+     "lastCheckedAt": "2027-01-02T11:17:05.632Z",
      "historyMatch": {
       "start": "2027-01-06",
       "end": "2027-01-06",
@@ -493,7 +493,7 @@
      "sourceUrl": "https://www.guidepharmacies.ma/pharmacies-de-garde/sale/pharmacie-inbiat.html",
      "listingUrl": "https://www.guidepharmacies.ma/pharmacies-de-garde/sale.html?date=2027-01-04",
      "sourcePublishedAt": "2027-01-04",
-     "lastCheckedAt": "2027-01-02T02:36:15.441Z",
+     "lastCheckedAt": "2027-01-02T11:17:05.632Z",
      "historyMatch": {
       "start": "2027-01-06",
       "end": "2027-01-07",
@@ -532,7 +532,7 @@
      "sourceUrl": "https://www.guidepharmacies.ma/pharmacies-de-garde/sale/pharmacie-la-nouvelle-cite-00h.html",
      "listingUrl": "https://www.guidepharmacies.ma/pharmacies-de-garde/sale.html?date=2027-01-04",
      "sourcePublishedAt": "2027-01-04",
-     "lastCheckedAt": "2027-01-02T02:36:15.441Z",
+     "lastCheckedAt": "2027-01-02T11:17:05.632Z",
      "historyMatch": {
       "start": "2027-01-06",
       "end": "2027-01-06",
@@ -571,7 +571,7 @@
      "sourceUrl": "https://www.guidepharmacies.ma/pharmacies-de-garde/sale/pharmacie-moustawsaf-bettana.html",
      "listingUrl": "https://www.guidepharmacies.ma/pharmacies-de-garde/sale.html?date=2027-01-04",
      "sourcePublishedAt": "2027-01-04",
-     "lastCheckedAt": "2027-01-02T02:36:15.441Z",
+     "lastCheckedAt": "2027-01-02T11:17:05.632Z",
      "historyMatch": {
       "start": "2027-01-06",
       "end": "2027-01-07",
@@ -610,7 +610,7 @@
      "sourceUrl": "https://www.guidepharmacies.ma/pharmacies-de-garde/ain-aouda/pharmacie-al-anouar-mer.html",
      "listingUrl": "https://www.guidepharmacies.ma/pharmacies-de-garde/temara.html?date=2027-01-04",
      "sourcePublishedAt": "2027-01-04",
-     "lastCheckedAt": "2027-01-02T02:36:15.441Z",
+     "lastCheckedAt": "2027-01-02T11:17:05.632Z",
      "historyMatch": {
       "start": "2027-01-06",
       "end": "2027-01-06",
@@ -649,7 +649,7 @@
      "sourceUrl": "https://www.guidepharmacies.ma/pharmacies-de-garde/ain-aouda/pharmacie-al-oussoul.html",
      "listingUrl": "https://www.guidepharmacies.ma/pharmacies-de-garde/temara.html?date=2027-01-04",
      "sourcePublishedAt": "2027-01-04",
-     "lastCheckedAt": "2027-01-02T02:36:15.441Z",
+     "lastCheckedAt": "2027-01-02T11:17:05.632Z",
      "historyMatch": {
       "start": "2027-01-06",
       "end": "2027-01-06",
@@ -688,7 +688,7 @@
      "sourceUrl": "https://www.guidepharmacies.ma/pharmacies-de-garde/ain-aouda/pharmacie-el-guich-mer.html",
      "listingUrl": "https://www.guidepharmacies.ma/pharmacies-de-garde/temara.html?date=2027-01-04",
      "sourcePublishedAt": "2027-01-04",
-     "lastCheckedAt": "2027-01-02T02:36:15.441Z",
+     "lastCheckedAt": "2027-01-02T11:17:05.632Z",
      "historyMatch": {
       "start": "2027-01-06",
       "end": "2027-01-06",
@@ -727,7 +727,7 @@
      "sourceUrl": "https://www.guidepharmacies.ma/pharmacies-de-garde/ain-aouda/pharmacie-regragui.html",
      "listingUrl": "https://www.guidepharmacies.ma/pharmacies-de-garde/temara.html?date=2027-01-04",
      "sourcePublishedAt": "2027-01-04",
-     "lastCheckedAt": "2027-01-02T02:36:15.441Z",
+     "lastCheckedAt": "2027-01-02T11:17:05.632Z",
      "historyMatch": {
       "start": "2027-01-06",
       "end": "2027-01-06",

@@ -1,6 +1,6 @@
 {
  "date": "2027-01-02",
- "generatedAt": "2027-01-02T02:36:15.441Z",
+ "generatedAt": "2027-01-02T11:17:05.632Z",
  "records": [
   {
    "id": "rabat-abdelkrim-khatabi",
@@ -8,9 +8,9 @@
    "address": "272 Av. Abdelkrim Al Khattabi, Prés Ancien Hôpital Marifie",
    "city": "rabat",
    "district": "Akkari-Ocean",
-   "latitude": 34.0273,
-   "longitude": -6.833,
-   "coordinatesSource": "district",
+   "latitude": 34.0218454,
+   "longitude": -6.8408929,
+   "coordinatesSource": "source",
    "phone": "+212537203881",
    "dutyDate": "2027-01-02",
    "dutyType": "day",
@@ -25,7 +25,7 @@
      "sourceUrl": "https://www.guidepharmacies.ma/pharmacies-de-garde/rabat/pharmacie-abdelkrim-el-khatabi-00hh.html",
      "listingUrl": "https://www.guidepharmacies.ma/pharmacies-de-garde/rabat.html",
      "sourcePublishedAt": "2026-12-28",
-     "lastCheckedAt": "2027-01-02T02:36:15.441Z",
+     "lastCheckedAt": "2027-01-02T11:17:05.632Z",
      "historyMatch": {
       "start": "2027-01-02",
       "end": "2027-01-02",
@@ -33,13 +33,26 @@
      },
      "dutyType": "day",
      "dutyLabel": "Akkari-Ocean (9h à 00h00)"
+    },
+    {
+     "sourceId": "annuaire-gratuit",
+     "sourceName": "annuaire-gratuit.ma",
+     "sourceUrl": "https://www.annuaire-gratuit.ma/pharmacies/pharmacie-abdelkrim-el-khatabi-s254092.html",
+     "listingUrl": "https://www.annuaire-gratuit.ma/pharmacie-garde-rabat.html",
+     "sourcePublishedAt": "2027-01-02",
+     "lastCheckedAt": "2027-01-02T11:17:05.632Z",
+     "historyMatch": {
+      "start": "2027-01-02",
+      "end": "2027-01-03",
+      "label": "Garde Jour"
+     },
+     "dutyType": null,
+     "dutyLabel": null
     }
    ],
    "verificationStatus": "confirmed",
-   "confidenceLevel": "low",
-   "notes": [
-    "Garde publiée dans le planning hebdomadaire de la source."
-   ]
+   "confidenceLevel": "high",
+   "notes": []
   },
   {
    "id": "rabat-khawarizmi",
@@ -47,9 +60,9 @@
    "address": "N°1180 Avenue El Menzeh Hay El Menzeh C.Y.M",
    "city": "rabat",
    "district": "Yacoub El Mansour",
-   "latitude": 33.984,
-   "longitude": -6.876,
-   "coordinatesSource": "district",
+   "latitude": 33.9731045,
+   "longitude": -6.8945851,
+   "coordinatesSource": "source",
    "phone": "+212537791179",
    "dutyDate": "2027-01-02",
    "dutyType": "day",
@@ -64,7 +77,7 @@
      "sourceUrl": "https://www.guidepharmacies.ma/pharmacies-de-garde/rabat/pharmacie-al-khawarizmi-00h.html",
      "listingUrl": "https://www.guidepharmacies.ma/pharmacies-de-garde/rabat.html",
      "sourcePublishedAt": "2026-12-28",
-     "lastCheckedAt": "2027-01-02T02:36:15.441Z",
+     "lastCheckedAt": "2027-01-02T11:17:05.632Z",
      "historyMatch": {
       "start": "2027-01-02",
       "end": "2027-01-02",
@@ -72,13 +85,26 @@
      },
      "dutyType": "day",
      "dutyLabel": "Yacoub El Mansour (9h à 00h00)"
+    },
+    {
+     "sourceId": "annuaire-gratuit",
+     "sourceName": "annuaire-gratuit.ma",
+     "sourceUrl": "https://www.annuaire-gratuit.ma/pharmacies/pharmacie-al-khawarizmi-s241334.html",
+     "listingUrl": "https://www.annuaire-gratuit.ma/pharmacie-garde-rabat.html",
+     "sourcePublishedAt": "2027-01-02",
+     "lastCheckedAt": "2027-01-02T11:17:05.632Z",
+     "historyMatch": {
+      "start": "2027-01-02",
+      "end": "2027-01-03",
+      "label": "Garde Jour"
+     },
+     "dutyType": null,
+     "dutyLabel": null
     }
    ],
    "verificationStatus": "confirmed",
-   "confidenceLevel": "low",
-   "notes": [
-    "Garde publiée dans le planning hebdomadaire de la source."
-   ]
+   "confidenceLevel": "high",
+   "notes": []
   },
   {
    "id": "rabat-marne",
@@ -103,7 +129,7 @@
      "sourceUrl": "https://www.guidepharmacies.ma/pharmacies-de-garde/rabat/pharmacie-de-la-marne-24h.html",
      "listingUrl": "https://www.guidepharmacies.ma/pharmacies-de-garde/rabat.html",
      "sourcePublishedAt": "2026-12-28",
-     "lastCheckedAt": "2027-01-02T02:36:15.441Z",
+     "lastCheckedAt": "2027-01-02T11:17:05.632Z",
      "historyMatch": {
       "start": "2027-01-02",
       "end": "2027-01-02",
@@ -111,13 +137,26 @@
      },
      "dutyType": "day",
      "dutyLabel": "Centre Ville (9h à 00h00)"
+    },
+    {
+     "sourceId": "annuaire-gratuit",
+     "sourceName": "annuaire-gratuit.ma",
+     "sourceUrl": "https://www.annuaire-gratuit.ma/pharmacies/pharmacie-de-la-marne-s241168.html",
+     "listingUrl": "https://www.annuaire-gratuit.ma/pharmacie-garde-rabat.html",
+     "sourcePublishedAt": "2027-01-02",
+     "lastCheckedAt": "2027-01-02T11:17:05.632Z",
+     "historyMatch": {
+      "start": "2027-01-02",
+      "end": "2027-01-03",
+      "label": "Garde Jour"
+     },
+     "dutyType": null,
+     "dutyLabel": null
     }
    ],
    "verificationStatus": "confirmed",
-   "confidenceLevel": "low",
-   "notes": [
-    "Garde publiée dans le planning hebdomadaire de la source."
-   ]
+   "confidenceLevel": "high",
+   "notes": []
   },
   {
    "id": "rabat-ibn-zohr",
@@ -125,9 +164,9 @@
    "address": "19,Bloc C Av Al Kifah Al Kamra, En face la Gare routière Kamra",
    "city": "rabat",
    "district": "Yacoub El Mansour",
-   "latitude": 33.984,
-   "longitude": -6.876,
-   "coordinatesSource": "district",
+   "latitude": 33.9915191,
+   "longitude": -6.8680917,
+   "coordinatesSource": "source",
    "phone": "+212537695523",
    "dutyDate": "2027-01-02",
    "dutyType": "day",
@@ -142,7 +181,7 @@
      "sourceUrl": "https://www.guidepharmacies.ma/pharmacies-de-garde/rabat/pharmacie-ibn-zohr-00h.html",
      "listingUrl": "https://www.guidepharmacies.ma/pharmacies-de-garde/rabat.html",
      "sourcePublishedAt": "2026-12-28",
-     "lastCheckedAt": "2027-01-02T02:36:15.441Z",
+     "lastCheckedAt": "2027-01-02T11:17:05.632Z",
      "historyMatch": {
       "start": "2027-01-02",
       "end": "2027-01-02",
@@ -150,13 +189,26 @@
      },
      "dutyType": "day",
      "dutyLabel": "Yacoub El Mansour (9h à 00h00)"
+    },
+    {
+     "sourceId": "annuaire-gratuit",
+     "sourceName": "annuaire-gratuit.ma",
+     "sourceUrl": "https://www.annuaire-gratuit.ma/pharmacies/pharmacie-ibn-zohr-s241332.html",
+     "listingUrl": "https://www.annuaire-gratuit.ma/pharmacie-garde-rabat.html",
+     "sourcePublishedAt": "2027-01-02",
+     "lastCheckedAt": "2027-01-02T11:17:05.632Z",
+     "historyMatch": {
+      "start": "2027-01-02",
+      "end": "2027-01-03",
+      "label": "Garde Jour"
+     },
+     "dutyType": null,
+     "dutyLabel": null
     }
    ],
    "verificationStatus": "confirmed",
-   "confidenceLevel": "low",
-   "notes": [
-    "Garde publiée dans le planning hebdomadaire de la source."
-   ]
+   "confidenceLevel": "high",
+   "notes": []
   },
   {
    "id": "rabat-marassa",
@@ -181,7 +233,7 @@
      "sourceUrl": "https://www.guidepharmacies.ma/pharmacies-de-garde/rabat/pharmacie-marassa-24hh.html",
      "listingUrl": "https://www.guidepharmacies.ma/pharmacies-de-garde/rabat.html",
      "sourcePublishedAt": "2026-12-28",
-     "lastCheckedAt": "2027-01-02T02:36:15.441Z",
+     "lastCheckedAt": "2027-01-02T11:17:05.632Z",
      "historyMatch": {
       "start": "2027-01-02",
       "end": "2027-01-03",
@@ -189,13 +241,26 @@
      },
      "dutyType": "continuous",
      "dutyLabel": "Ocean-Orangers 24h/24h"
+    },
+    {
+     "sourceId": "annuaire-gratuit",
+     "sourceName": "annuaire-gratuit.ma",
+     "sourceUrl": "https://www.annuaire-gratuit.ma/pharmacies/pharmacie-marassa-s236148.html",
+     "listingUrl": "https://www.annuaire-gratuit.ma/pharmacie-garde-rabat.html",
+     "sourcePublishedAt": "2027-01-02",
+     "lastCheckedAt": "2027-01-02T11:17:05.632Z",
+     "historyMatch": {
+      "start": "2027-01-02",
+      "end": "2027-01-03",
+      "label": "Garde Jour et Nuit"
+     },
+     "dutyType": "continuous",
+     "dutyLabel": "Ouvert 24h/24"
     }
    ],
    "verificationStatus": "confirmed",
-   "confidenceLevel": "low",
-   "notes": [
-    "Garde publiée dans le planning hebdomadaire de la source."
-   ]
+   "confidenceLevel": "high",
+   "notes": []
   },
   {
    "id": "rabat-oqba",
@@ -203,9 +268,9 @@
    "address": "62 Avenue OQBA - Tél: 0537 77 26 99",
    "city": "rabat",
    "district": "Agdal",
-   "latitude": 33.9983,
-   "longitude": -6.8543,
-   "coordinatesSource": "district",
+   "latitude": 34.003118,
+   "longitude": -6.8498515,
+   "coordinatesSource": "source",
    "phone": "+212537772699",
    "dutyDate": "2027-01-02",
    "dutyType": "continuous",
@@ -220,7 +285,7 @@
      "sourceUrl": "https://www.guidepharmacies.ma/pharmacies-de-garde/rabat/pharmacie-oqba-sam.html",
      "listingUrl": "https://www.guidepharmacies.ma/pharmacies-de-garde/rabat.html",
      "sourcePublishedAt": "2026-12-28",
-     "lastCheckedAt": "2027-01-02T02:36:15.441Z",
+     "lastCheckedAt": "2027-01-02T11:17:05.632Z",
      "historyMatch": {
       "start": "2027-01-02",
       "end": "2027-01-03",
@@ -228,13 +293,26 @@
      },
      "dutyType": "continuous",
      "dutyLabel": "Agdal 24h/24h"
+    },
+    {
+     "sourceId": "annuaire-gratuit",
+     "sourceName": "annuaire-gratuit.ma",
+     "sourceUrl": "https://www.annuaire-gratuit.ma/pharmacies/pharmacie-oqba-s117136.html",
+     "listingUrl": "https://www.annuaire-gratuit.ma/pharmacie-garde-rabat.html",
+     "sourcePublishedAt": "2027-01-02",
+     "lastCheckedAt": "2027-01-02T11:17:05.632Z",
+     "historyMatch": {
+      "start": "2027-01-02",
+      "end": "2027-01-03",
+      "label": "Garde Jour et Nuit"
+     },
+     "dutyType": "continuous",
+     "dutyLabel": "Ouvert 24h/24"
     }
    ],
    "verificationStatus": "confirmed",
-   "confidenceLevel": "low",
-   "notes": [
-    "Garde publiée dans le planning hebdomadaire de la source."
-   ]
+   "confidenceLevel": "high",
+   "notes": []
   },
   {
    "id": "rabat-rabi",
@@ -242,9 +320,9 @@
    "address": "Résidence ERRABIA (En Face Collège Talha)",
    "city": "rabat",
    "district": "Takadoum & Souissi",
-   "latitude": 33.988,
-   "longitude": -6.818,
-   "coordinatesSource": "district",
+   "latitude": 33.9769904,
+   "longitude": -6.8202112,
+   "coordinatesSource": "source",
    "phone": "+212537656692",
    "dutyDate": "2027-01-02",
    "dutyType": "continuous",
@@ -259,7 +337,7 @@
      "sourceUrl": "https://www.guidepharmacies.ma/pharmacies-de-garde/rabat/pharmacie-rabi-sam.html",
      "listingUrl": "https://www.guidepharmacies.ma/pharmacies-de-garde/rabat.html",
      "sourcePublishedAt": "2026-12-28",
-     "lastCheckedAt": "2027-01-02T02:36:15.441Z",
+     "lastCheckedAt": "2027-01-02T11:17:05.632Z",
      "historyMatch": {
       "start": "2027-01-02",
       "end": "2027-01-03",
@@ -267,13 +345,26 @@
      },
      "dutyType": "continuous",
      "dutyLabel": "Takadoum & Souissi (24h/24h)"
+    },
+    {
+     "sourceId": "annuaire-gratuit",
+     "sourceName": "annuaire-gratuit.ma",
+     "sourceUrl": "https://www.annuaire-gratuit.ma/pharmacies/pharmacie-rabi-s137919.html",
+     "listingUrl": "https://www.annuaire-gratuit.ma/pharmacie-garde-rabat.html",
+     "sourcePublishedAt": "2027-01-02",
+     "lastCheckedAt": "2027-01-02T11:17:05.632Z",
+     "historyMatch": {
+      "start": "2027-01-02",
+      "end": "2027-01-03",
+      "label": "Garde Jour et Nuit"
+     },
+     "dutyType": "continuous",
+     "dutyLabel": "Ouvert 24h/24"
     }
    ],
    "verificationStatus": "confirmed",
-   "confidenceLevel": "low",
-   "notes": [
-    "Garde publiée dans le planning hebdomadaire de la source."
-   ]
+   "confidenceLevel": "high",
+   "notes": []
   },
   {
    "id": "rabat-sanaoubar-riad",
@@ -281,9 +372,9 @@
    "address": "Av Sanaoubar (A coté de mosquée Saif) sect 18",
    "city": "rabat",
    "district": "Hay Riad",
-   "latitude": 33.95688,
-   "longitude": -6.877675,
-   "coordinatesSource": "district",
+   "latitude": 33.9579101,
+   "longitude": -6.879474,
+   "coordinatesSource": "source",
    "phone": "+212537717110",
    "dutyDate": "2027-01-02",
    "dutyType": "continuous",
@@ -298,7 +389,7 @@
      "sourceUrl": "https://www.guidepharmacies.ma/pharmacies-de-garde/rabat/pharmacie-sanaoubar-riad-sam.html",
      "listingUrl": "https://www.guidepharmacies.ma/pharmacies-de-garde/rabat.html",
      "sourcePublishedAt": "2026-12-28",
-     "lastCheckedAt": "2027-01-02T02:36:15.441Z",
+     "lastCheckedAt": "2027-01-02T11:17:05.632Z",
      "historyMatch": {
       "start": "2027-01-02",
       "end": "2027-01-03",
@@ -306,13 +397,26 @@
      },
      "dutyType": "continuous",
      "dutyLabel": "Hay Riad 24h/24h"
+    },
+    {
+     "sourceId": "annuaire-gratuit",
+     "sourceName": "annuaire-gratuit.ma",
+     "sourceUrl": "https://www.annuaire-gratuit.ma/pharmacies/pharmacie-sanaoubar-riad-s241219.html",
+     "listingUrl": "https://www.annuaire-gratuit.ma/pharmacie-garde-rabat.html",
+     "sourcePublishedAt": "2027-01-02",
+     "lastCheckedAt": "2027-01-02T11:17:05.632Z",
+     "historyMatch": {
+      "start": "2027-01-02",
+      "end": "2027-01-03",
+      "label": "Garde Jour et Nuit"
+     },
+     "dutyType": "continuous",
+     "dutyLabel": "Ouvert 24h/24"
     }
    ],
    "verificationStatus": "confirmed",
-   "confidenceLevel": "low",
-   "notes": [
-    "Garde publiée dans le planning hebdomadaire de la source."
-   ]
+   "confidenceLevel": "high",
+   "notes": []
   },
   {
    "id": "rabat-souika",
@@ -337,7 +441,7 @@
      "sourceUrl": "https://www.guidepharmacies.ma/pharmacies-de-garde/rabat/pharmacie-souika-sam.html",
      "listingUrl": "https://www.guidepharmacies.ma/pharmacies-de-garde/rabat.html",
      "sourcePublishedAt": "2026-12-28",
-     "lastCheckedAt": "2027-01-02T02:36:15.441Z",
+     "lastCheckedAt": "2027-01-02T11:17:05.632Z",
      "historyMatch": {
       "start": "2027-01-02",
       "end": "2027-01-02",
@@ -345,13 +449,26 @@
      },
      "dutyType": "day",
      "dutyLabel": "Medina (9h à 22h00)"
+    },
+    {
+     "sourceId": "annuaire-gratuit",
+     "sourceName": "annuaire-gratuit.ma",
+     "sourceUrl": "https://www.annuaire-gratuit.ma/pharmacies/pharmacie-souika-s236271.html",
+     "listingUrl": "https://www.annuaire-gratuit.ma/pharmacie-garde-rabat.html",
+     "sourcePublishedAt": "2027-01-02",
+     "lastCheckedAt": "2027-01-02T11:17:05.632Z",
+     "historyMatch": {
+      "start": "2027-01-02",
+      "end": "2027-01-03",
+      "label": "Garde Jour"
+     },
+     "dutyType": null,
+     "dutyLabel": null
     }
    ],
    "verificationStatus": "confirmed",
-   "confidenceLevel": "low",
-   "notes": [
-    "Garde publiée dans le planning hebdomadaire de la source."
-   ]
+   "confidenceLevel": "high",
+   "notes": []
   },
   {
    "id": "sale-aicha",
@@ -376,7 +493,7 @@
      "sourceUrl": "https://www.guidepharmacies.ma/pharmacies-de-garde/sale/pharmacie-aicha-sam.html",
      "listingUrl": "https://www.guidepharmacies.ma/pharmacies-de-garde/sale.html",
      "sourcePublishedAt": "2026-12-28",
-     "lastCheckedAt": "2027-01-02T02:36:15.441Z",
+     "lastCheckedAt": "2027-01-02T11:17:05.632Z",
      "historyMatch": {
       "start": "2027-01-02",
       "end": "2027-01-02",
@@ -415,7 +532,7 @@
      "sourceUrl": "https://www.guidepharmacies.ma/pharmacies-de-garde/sale/pharmacie-al-hayat-sam.html",
      "listingUrl": "https://www.guidepharmacies.ma/pharmacies-de-garde/sale.html",
      "sourcePublishedAt": "2026-12-28",
-     "lastCheckedAt": "2027-01-02T02:36:15.441Z",
+     "lastCheckedAt": "2027-01-02T11:17:05.632Z",
      "historyMatch": {
       "start": "2027-01-02",
       "end": "2027-01-03",
@@ -423,13 +540,26 @@
      },
      "dutyType": "continuous",
      "dutyLabel": "Hay Essalam 24h/24h"
+    },
+    {
+     "sourceId": "annuaire-gratuit",
+     "sourceName": "annuaire-gratuit.ma",
+     "sourceUrl": "https://www.annuaire-gratuit.ma/pharmacies/pharmacie-al-hayat-s241589.html",
+     "listingUrl": "https://www.annuaire-gratuit.ma/pharmacie-garde-sale.html",
+     "sourcePublishedAt": "2027-01-02",
+     "lastCheckedAt": "2027-01-02T11:17:05.632Z",
+     "historyMatch": {
+      "start": "2027-01-02",
+      "end": "2027-01-03",
+      "label": "Garde Jour et Nuit"
+     },
+     "dutyType": "continuous",
+     "dutyLabel": "Ouvert 24h/24"
     }
    ],
    "verificationStatus": "confirmed",
-   "confidenceLevel": "low",
-   "notes": [
-    "Garde publiée dans le planning hebdomadaire de la source."
-   ]
+   "confidenceLevel": "high",
+   "notes": []
   },
   {
    "id": "sale-maarid",
@@ -437,9 +567,9 @@
    "address": "Avenue My Abdellah, Centre commercial AL MAÂRID Etage I",
    "city": "sale",
    "district": "Sala El Jadida",
-   "latitude": 34.001557,
-   "longitude": -6.74659,
-   "coordinatesSource": "district",
+   "latitude": 33.9999462,
+   "longitude": -6.7452248,
+   "coordinatesSource": "source",
    "phone": "+212537534950",
    "dutyDate": "2027-01-02",
    "dutyType": "day",
@@ -454,7 +584,7 @@
      "sourceUrl": "https://www.guidepharmacies.ma/pharmacies-de-garde/sale/pharmacie-al-maarid-00h.html",
      "listingUrl": "https://www.guidepharmacies.ma/pharmacies-de-garde/sale.html",
      "sourcePublishedAt": "2026-12-28",
-     "lastCheckedAt": "2027-01-02T02:36:15.441Z",
+     "lastCheckedAt": "2027-01-02T11:17:05.632Z",
      "historyMatch": {
       "start": "2027-01-02",
       "end": "2027-01-02",
@@ -462,13 +592,26 @@
      },
      "dutyType": "day",
      "dutyLabel": "Sala El Jadida (9h à 00h00)"
+    },
+    {
+     "sourceId": "annuaire-gratuit",
+     "sourceName": "annuaire-gratuit.ma",
+     "sourceUrl": "https://www.annuaire-gratuit.ma/pharmacies/pharmacie-al-maarid-s237396.html",
+     "listingUrl": "https://www.annuaire-gratuit.ma/pharmacie-garde-sale.html",
+     "sourcePublishedAt": "2027-01-02",
+     "lastCheckedAt": "2027-01-02T11:17:05.632Z",
+     "historyMatch": {
+      "start": "2027-01-02",
+      "end": "2027-01-03",
+      "label": "Garde Jour"
+     },
+     "dutyType": null,
+     "dutyLabel": null
     }
    ],
    "verificationStatus": "confirmed",
-   "confidenceLevel": "low",
-   "notes": [
-    "Garde publiée dans le planning hebdomadaire de la source."
-   ]
+   "confidenceLevel": "high",
+   "notes": []
   },
   {
    "id": "sale-annajah",
@@ -493,7 +636,7 @@
      "sourceUrl": "https://www.guidepharmacies.ma/pharmacies-de-garde/sale/pharmacie-annajah-sam.html",
      "listingUrl": "https://www.guidepharmacies.ma/pharmacies-de-garde/sale.html",
      "sourcePublishedAt": "2026-12-28",
-     "lastCheckedAt": "2027-01-02T02:36:15.441Z",
+     "lastCheckedAt": "2027-01-02T11:17:05.632Z",
      "historyMatch": {
       "start": "2027-01-02",
       "end": "2027-01-02",
@@ -501,13 +644,26 @@
      },
      "dutyType": "day",
      "dutyLabel": "Al Mohit Abouab Sala (9h à 00h00)"
+    },
+    {
+     "sourceId": "annuaire-gratuit",
+     "sourceName": "annuaire-gratuit.ma",
+     "sourceUrl": "https://www.annuaire-gratuit.ma/pharmacies/pharmacie-annajah-s238097.html",
+     "listingUrl": "https://www.annuaire-gratuit.ma/pharmacie-garde-sale.html",
+     "sourcePublishedAt": "2027-01-02",
+     "lastCheckedAt": "2027-01-02T11:17:05.632Z",
+     "historyMatch": {
+      "start": "2027-01-02",
+      "end": "2027-01-03",
+      "label": "Garde Jour"
+     },
+     "dutyType": null,
+     "dutyLabel": null
     }
    ],
    "verificationStatus": "confirmed",
-   "confidenceLevel": "low",
-   "notes": [
-    "Garde publiée dans le planning hebdomadaire de la source."
-   ]
+   "confidenceLevel": "high",
+   "notes": []
   },
   {
    "id": "sale-ar-razi",
@@ -532,7 +688,7 @@
      "sourceUrl": "https://www.guidepharmacies.ma/pharmacies-de-garde/sale/pharmacie-ar-razi-sam.html",
      "listingUrl": "https://www.guidepharmacies.ma/pharmacies-de-garde/sale.html",
      "sourcePublishedAt": "2026-12-28",
-     "lastCheckedAt": "2027-01-02T02:36:15.441Z",
+     "lastCheckedAt": "2027-01-02T11:17:05.632Z",
      "historyMatch": {
       "start": "2027-01-02",
       "end": "2027-01-03",
@@ -540,13 +696,26 @@
      },
      "dutyType": "continuous",
      "dutyLabel": "Bettana 24h/24h"
+    },
+    {
+     "sourceId": "annuaire-gratuit",
+     "sourceName": "annuaire-gratuit.ma",
+     "sourceUrl": "https://www.annuaire-gratuit.ma/pharmacies/pharmacie-ar-razi-s253989.html",
+     "listingUrl": "https://www.annuaire-gratuit.ma/pharmacie-garde-sale.html",
+     "sourcePublishedAt": "2027-01-02",
+     "lastCheckedAt": "2027-01-02T11:17:05.632Z",
+     "historyMatch": {
+      "start": "2027-01-02",
+      "end": "2027-01-03",
+      "label": "Garde Jour et Nuit"
+     },
+     "dutyType": "continuous",
+     "dutyLabel": "Ouvert 24h/24"
     }
    ],
    "verificationStatus": "confirmed",
-   "confidenceLevel": "low",
-   "notes": [
-    "Garde publiée dans le planning hebdomadaire de la source."
-   ]
+   "confidenceLevel": "high",
+   "notes": []
   },
   {
    "id": "sale-aryad",
@@ -571,7 +740,7 @@
      "sourceUrl": "https://www.guidepharmacies.ma/pharmacies-de-garde/sale/pharmacie-aryad-sam.html",
      "listingUrl": "https://www.guidepharmacies.ma/pharmacies-de-garde/sale.html",
      "sourcePublishedAt": "2026-12-28",
-     "lastCheckedAt": "2027-01-02T02:36:15.441Z",
+     "lastCheckedAt": "2027-01-02T11:17:05.632Z",
      "historyMatch": {
       "start": "2027-01-02",
       "end": "2027-01-03",
@@ -579,13 +748,26 @@
      },
      "dutyType": "continuous",
      "dutyLabel": "Tabriquet 24h/24h"
+    },
+    {
+     "sourceId": "annuaire-gratuit",
+     "sourceName": "annuaire-gratuit.ma",
+     "sourceUrl": "https://www.annuaire-gratuit.ma/pharmacies/pharmacie-aryad-s241623.html",
+     "listingUrl": "https://www.annuaire-gratuit.ma/pharmacie-garde-sale.html",
+     "sourcePublishedAt": "2027-01-02",
+     "lastCheckedAt": "2027-01-02T11:17:05.632Z",
+     "historyMatch": {
+      "start": "2027-01-02",
+      "end": "2027-01-03",
+      "label": "Garde Jour et Nuit"
+     },
+     "dutyType": "continuous",
+     "dutyLabel": "Ouvert 24h/24"
     }
    ],
    "verificationStatus": "confirmed",
-   "confidenceLevel": "low",
-   "notes": [
-    "Garde publiée dans le planning hebdomadaire de la source."
-   ]
+   "confidenceLevel": "high",
+   "notes": []
   },
   {
    "id": "sale-hamza",
@@ -610,7 +792,7 @@
      "sourceUrl": "https://www.guidepharmacies.ma/pharmacies-de-garde/sale/pharmacie-hamza-sam.html",
      "listingUrl": "https://www.guidepharmacies.ma/pharmacies-de-garde/sale.html",
      "sourcePublishedAt": "2026-12-28",
-     "lastCheckedAt": "2027-01-02T02:36:15.441Z",
+     "lastCheckedAt": "2027-01-02T11:17:05.632Z",
      "historyMatch": {
       "start": "2027-01-02",
       "end": "2027-01-03",
@@ -618,13 +800,26 @@
      },
      "dutyType": "continuous",
      "dutyLabel": "Hay Arrahma (24h/24h)"
+    },
+    {
+     "sourceId": "annuaire-gratuit",
+     "sourceName": "annuaire-gratuit.ma",
+     "sourceUrl": "https://www.annuaire-gratuit.ma/pharmacies/pharmacie-hamza-s236848.html",
+     "listingUrl": "https://www.annuaire-gratuit.ma/pharmacie-garde-sale.html",
+     "sourcePublishedAt": "2027-01-02",
+     "lastCheckedAt": "2027-01-02T11:17:05.632Z",
+     "historyMatch": {
+      "start": "2027-01-02",
+      "end": "2027-01-03",
+      "label": "Garde Jour et Nuit"
+     },
+     "dutyType": "continuous",
+     "dutyLabel": "Ouvert 24h/24"
     }
    ],
    "verificationStatus": "confirmed",
-   "confidenceLevel": "low",
-   "notes": [
-    "Garde publiée dans le planning hebdomadaire de la source."
-   ]
+   "confidenceLevel": "high",
+   "notes": []
   },
   {
    "id": "sale-base",
@@ -649,7 +844,7 @@
      "sourceUrl": "https://www.guidepharmacies.ma/pharmacies-de-garde/sale/pharmacie-la-base-sam.html",
      "listingUrl": "https://www.guidepharmacies.ma/pharmacies-de-garde/sale.html",
      "sourcePublishedAt": "2026-12-28",
-     "lastCheckedAt": "2027-01-02T02:36:15.441Z",
+     "lastCheckedAt": "2027-01-02T11:17:05.632Z",
      "historyMatch": {
       "start": "2027-01-02",
       "end": "2027-01-02",
@@ -657,13 +852,26 @@
      },
      "dutyType": "day",
      "dutyLabel": "Hay Linbiate (9h à 00h00)"
+    },
+    {
+     "sourceId": "annuaire-gratuit",
+     "sourceName": "annuaire-gratuit.ma",
+     "sourceUrl": "https://www.annuaire-gratuit.ma/pharmacies/pharmacie-la-base-s241344.html",
+     "listingUrl": "https://www.annuaire-gratuit.ma/pharmacie-garde-sale.html",
+     "sourcePublishedAt": "2027-01-02",
+     "lastCheckedAt": "2027-01-02T11:17:05.632Z",
+     "historyMatch": {
+      "start": "2027-01-02",
+      "end": "2027-01-03",
+      "label": "Garde Jour"
+     },
+     "dutyType": null,
+     "dutyLabel": null
     }
    ],
    "verificationStatus": "confirmed",
-   "confidenceLevel": "low",
-   "notes": [
-    "Garde publiée dans le planning hebdomadaire de la source."
-   ]
+   "confidenceLevel": "high",
+   "notes": []
   },
   {
    "id": "sale-moulay-ismail",
@@ -688,7 +896,7 @@
      "sourceUrl": "https://www.guidepharmacies.ma/pharmacies-de-garde/sale/pharmacie-moulay-ismail-s-sam.html",
      "listingUrl": "https://www.guidepharmacies.ma/pharmacies-de-garde/sale.html",
      "sourcePublishedAt": "2026-12-28",
-     "lastCheckedAt": "2027-01-02T02:36:15.441Z",
+     "lastCheckedAt": "2027-01-02T11:17:05.632Z",
      "historyMatch": {
       "start": "2027-01-02",
       "end": "2027-01-03",
@@ -727,7 +935,7 @@
      "sourceUrl": "https://www.guidepharmacies.ma/pharmacies-de-garde/sale/pharmacie-taiba-24h.html",
      "listingUrl": "https://www.guidepharmacies.ma/pharmacies-de-garde/sale.html",
      "sourcePublishedAt": "2026-12-28",
-     "lastCheckedAt": "2027-01-02T02:36:15.441Z",
+     "lastCheckedAt": "2027-01-02T11:17:05.632Z",
      "historyMatch": {
       "start": "2027-01-02",
       "end": "2027-01-03",
@@ -735,13 +943,26 @@
      },
      "dutyType": "continuous",
      "dutyLabel": "Sala El Jadida (24h/24h)"
+    },
+    {
+     "sourceId": "annuaire-gratuit",
+     "sourceName": "annuaire-gratuit.ma",
+     "sourceUrl": "https://www.annuaire-gratuit.ma/pharmacies/pharmacie-taiba-s237143.html",
+     "listingUrl": "https://www.annuaire-gratuit.ma/pharmacie-garde-sale.html",
+     "sourcePublishedAt": "2027-01-02",
+     "lastCheckedAt": "2027-01-02T11:17:05.632Z",
+     "historyMatch": {
+      "start": "2027-01-02",
+      "end": "2027-01-03",
+      "label": "Garde Jour et Nuit"
+     },
+     "dutyType": "continuous",
+     "dutyLabel": "Ouvert 24h/24"
     }
    ],
    "verificationStatus": "confirmed",
-   "confidenceLevel": "low",
-   "notes": [
-    "Garde publiée dans le planning hebdomadaire de la source."
-   ]
+   "confidenceLevel": "high",
+   "notes": []
   },
   {
    "id": "temara-anouar",
@@ -766,7 +987,7 @@
      "sourceUrl": "https://www.guidepharmacies.ma/pharmacies-de-garde/ain-aouda/pharmacie-al-anouar-sam.html",
      "listingUrl": "https://www.guidepharmacies.ma/pharmacies-de-garde/temara.html",
      "sourcePublishedAt": "2026-12-28",
-     "lastCheckedAt": "2027-01-02T02:36:15.441Z",
+     "lastCheckedAt": "2027-01-02T11:17:05.632Z",
      "historyMatch": {
       "start": "2027-01-02",
       "end": "2027-01-02",
@@ -774,13 +995,26 @@
      },
      "dutyType": "day",
      "dutyLabel": "Oulad Mtaâ (9h00 à 00h00)"
+    },
+    {
+     "sourceId": "annuaire-gratuit",
+     "sourceName": "annuaire-gratuit.ma",
+     "sourceUrl": "https://www.annuaire-gratuit.ma/pharmacies/pharmacie-al-anouar-s241888.html",
+     "listingUrl": "https://www.annuaire-gratuit.ma/pharmacie-garde-temara.html",
+     "sourcePublishedAt": "2027-01-02",
+     "lastCheckedAt": "2027-01-02T11:17:05.632Z",
+     "historyMatch": {
+      "start": "2027-01-02",
+      "end": "2027-01-03",
+      "label": "Garde Jour"
+     },
+     "dutyType": null,
+     "dutyLabel": null
     }
    ],
    "verificationStatus": "confirmed",
-   "confidenceLevel": "low",
-   "notes": [
-    "Garde publiée dans le planning hebdomadaire de la source."
-   ]
+   "confidenceLevel": "high",
+   "notes": []
   },
   {
    "id": "temara-centrale-annasr",
@@ -805,7 +1039,7 @@
      "sourceUrl": "https://www.guidepharmacies.ma/pharmacies-de-garde/ain-aouda/pharmacie-centrale-annasr-sam.html",
      "listingUrl": "https://www.guidepharmacies.ma/pharmacies-de-garde/temara.html",
      "sourcePublishedAt": "2026-12-28",
-     "lastCheckedAt": "2027-01-02T02:36:15.441Z",
+     "lastCheckedAt": "2027-01-02T11:17:05.632Z",
      "historyMatch": {
       "start": "2027-01-02",
       "end": "2027-01-02",
@@ -813,13 +1047,26 @@
      },
      "dutyType": "day",
      "dutyLabel": "Centre (9h à 00h00)"
+    },
+    {
+     "sourceId": "annuaire-gratuit",
+     "sourceName": "annuaire-gratuit.ma",
+     "sourceUrl": "https://www.annuaire-gratuit.ma/pharmacies/pharmacie-centrale-annasr-s241563.html",
+     "listingUrl": "https://www.annuaire-gratuit.ma/pharmacie-garde-temara.html",
+     "sourcePublishedAt": "2027-01-02",
+     "lastCheckedAt": "2027-01-02T11:17:05.632Z",
+     "historyMatch": {
+      "start": "2027-01-02",
+      "end": "2027-01-03",
+      "label": "Garde Jour"
+     },
+     "dutyType": null,
+     "dutyLabel": null
     }
    ],
    "verificationStatus": "confirmed",
-   "confidenceLevel": "low",
-   "notes": [
-    "Garde publiée dans le planning hebdomadaire de la source."
-   ]
+   "confidenceLevel": "high",
+   "notes": []
   },
   {
    "id": "temara-dakar",
@@ -844,7 +1091,7 @@
      "sourceUrl": "https://www.guidepharmacies.ma/pharmacies-de-garde/ain-aouda/pharmacie-dakar-dim.html",
      "listingUrl": "https://www.guidepharmacies.ma/pharmacies-de-garde/temara.html",
      "sourcePublishedAt": "2026-12-28",
-     "lastCheckedAt": "2027-01-02T02:36:15.441Z",
+     "lastCheckedAt": "2027-01-02T11:17:05.632Z",
      "historyMatch": {
       "start": "2027-01-02",
       "end": "2027-01-02",
@@ -883,7 +1130,7 @@
      "sourceUrl": "https://www.guidepharmacies.ma/pharmacies-de-garde/ain-aouda/pharmacie-des-cites-sam.html",
      "listingUrl": "https://www.guidepharmacies.ma/pharmacies-de-garde/temara.html",
      "sourcePublishedAt": "2026-12-28",
-     "lastCheckedAt": "2027-01-02T02:36:15.441Z",
+     "lastCheckedAt": "2027-01-02T11:17:05.632Z",
      "historyMatch": {
       "start": "2027-01-02",
       "end": "2027-01-02",
@@ -891,13 +1138,26 @@
      },
      "dutyType": "day",
      "dutyLabel": "El Guich Oudaya (9h à 23h00)"
+    },
+    {
+     "sourceId": "annuaire-gratuit",
+     "sourceName": "annuaire-gratuit.ma",
+     "sourceUrl": "https://www.annuaire-gratuit.ma/pharmacies/pharmacie-des-cites-s251642.html",
+     "listingUrl": "https://www.annuaire-gratuit.ma/pharmacie-garde-temara.html",
+     "sourcePublishedAt": "2027-01-02",
+     "lastCheckedAt": "2027-01-02T11:17:05.632Z",
+     "historyMatch": {
+      "start": "2027-01-02",
+      "end": "2027-01-03",
+      "label": "Garde Jour"
+     },
+     "dutyType": null,
+     "dutyLabel": null
     }
    ],
    "verificationStatus": "confirmed",
-   "confidenceLevel": "low",
-   "notes": [
-    "Garde publiée dans le planning hebdomadaire de la source."
-   ]
+   "confidenceLevel": "high",
+   "notes": []
   },
   {
    "id": "temara-jorio",
@@ -905,9 +1165,9 @@
    "address": "1319, Im B, Lot Al Wifak",
    "city": "temara",
    "district": "Centre (Al Wifak)",
-   "latitude": 33.923154,
-   "longitude": -6.942151,
-   "coordinatesSource": "district",
+   "latitude": 33.921692,
+   "longitude": -6.9344196,
+   "coordinatesSource": "source",
    "phone": "+212537616589",
    "dutyDate": "2027-01-02",
    "dutyType": "continuous",
@@ -922,7 +1182,7 @@
      "sourceUrl": "https://www.guidepharmacies.ma/pharmacies-de-garde/ain-aouda/pharmacie-jorio-sam.html",
      "listingUrl": "https://www.guidepharmacies.ma/pharmacies-de-garde/temara.html",
      "sourcePublishedAt": "2026-12-28",
-     "lastCheckedAt": "2027-01-02T02:36:15.441Z",
+     "lastCheckedAt": "2027-01-02T11:17:05.632Z",
      "historyMatch": {
       "start": "2027-01-02",
       "end": "2027-01-03",
@@ -930,13 +1190,26 @@
      },
      "dutyType": "continuous",
      "dutyLabel": "Centre (Al Wifak) 24h/24h"
+    },
+    {
+     "sourceId": "annuaire-gratuit",
+     "sourceName": "annuaire-gratuit.ma",
+     "sourceUrl": "https://www.annuaire-gratuit.ma/pharmacies/pharmacie-jorio-s241048.html",
+     "listingUrl": "https://www.annuaire-gratuit.ma/pharmacie-garde-temara.html",
+     "sourcePublishedAt": "2027-01-02",
+     "lastCheckedAt": "2027-01-02T11:17:05.632Z",
+     "historyMatch": {
+      "start": "2027-01-02",
+      "end": "2027-01-03",
+      "label": "Garde Jour et Nuit"
+     },
+     "dutyType": "continuous",
+     "dutyLabel": "Ouvert 24h/24"
     }
    ],
    "verificationStatus": "confirmed",
-   "confidenceLevel": "low",
-   "notes": [
-    "Garde publiée dans le planning hebdomadaire de la source."
-   ]
+   "confidenceLevel": "high",
+   "notes": []
   },
   {
    "id": "temara-source",
@@ -944,9 +1217,9 @@
    "address": "1 Lotissement sapeur pompier Masjid Elikhaa Massira 1",
    "city": "temara",
    "district": "El Massira",
-   "latitude": 33.931567,
-   "longitude": -6.901402,
-   "coordinatesSource": "district",
+   "latitude": 33.9344541,
+   "longitude": -6.8919581,
+   "coordinatesSource": "source",
    "phone": "+212537604778",
    "dutyDate": "2027-01-02",
    "dutyType": "continuous",
@@ -961,7 +1234,7 @@
      "sourceUrl": "https://www.guidepharmacies.ma/pharmacies-de-garde/ain-aouda/pharmacie-la-source-sam.html",
      "listingUrl": "https://www.guidepharmacies.ma/pharmacies-de-garde/temara.html",
      "sourcePublishedAt": "2026-12-28",
-     "lastCheckedAt": "2027-01-02T02:36:15.441Z",
+     "lastCheckedAt": "2027-01-02T11:17:05.632Z",
      "historyMatch": {
       "start": "2027-01-02",
       "end": "2027-01-03",
@@ -969,13 +1242,26 @@
      },
      "dutyType": "continuous",
      "dutyLabel": "El Massira (24h/24h)"
+    },
+    {
+     "sourceId": "annuaire-gratuit",
+     "sourceName": "annuaire-gratuit.ma",
+     "sourceUrl": "https://www.annuaire-gratuit.ma/pharmacies/pharmacie-la-source-s237264.html",
+     "listingUrl": "https://www.annuaire-gratuit.ma/pharmacie-garde-temara.html",
+     "sourcePublishedAt": "2027-01-02",
+     "lastCheckedAt": "2027-01-02T11:17:05.632Z",
+     "historyMatch": {
+      "start": "2027-01-02",
+      "end": "2027-01-03",
+      "label": "Garde Jour et Nuit"
+     },
+     "dutyType": "continuous",
+     "dutyLabel": "Ouvert 24h/24"
     }
    ],
    "verificationStatus": "confirmed",
-   "confidenceLevel": "low",
-   "notes": [
-    "Garde publiée dans le planning hebdomadaire de la source."
-   ]
+   "confidenceLevel": "high",
+   "notes": []
   },
   {
    "id": "temara-masjid-annour",
@@ -988,7 +1274,7 @@
    "coordinatesSource": "source",
    "phone": "+212537619778",
    "dutyDate": "2027-01-02",
-   "dutyType": null,
+   "dutyType": "continuous",
    "dutyLabel": "Tamesna",
    "hoursText": null,
    "dutyStartDate": "2027-01-02",
@@ -1000,7 +1286,7 @@
      "sourceUrl": "https://www.guidepharmacies.ma/pharmacies-de-garde/ain-aouda/pharmacie-masjid-annour-sam.html",
      "listingUrl": "https://www.guidepharmacies.ma/pharmacies-de-garde/temara.html",
      "sourcePublishedAt": "2026-12-28",
-     "lastCheckedAt": "2027-01-02T02:36:15.441Z",
+     "lastCheckedAt": "2027-01-02T11:17:05.632Z",
      "historyMatch": {
       "start": "2027-01-02",
       "end": "2027-01-02",
@@ -1008,13 +1294,26 @@
      },
      "dutyType": null,
      "dutyLabel": "Tamesna"
+    },
+    {
+     "sourceId": "annuaire-gratuit",
+     "sourceName": "annuaire-gratuit.ma",
+     "sourceUrl": "https://www.annuaire-gratuit.ma/pharmacies/pharmacie-masjid-annour-s241661.html",
+     "listingUrl": "https://www.annuaire-gratuit.ma/pharmacie-garde-temara.html",
+     "sourcePublishedAt": "2027-01-02",
+     "lastCheckedAt": "2027-01-02T11:17:05.632Z",
+     "historyMatch": {
+      "start": "2027-01-02",
+      "end": "2027-01-03",
+      "label": "Garde Jour et Nuit"
+     },
+     "dutyType": "continuous",
+     "dutyLabel": "Ouvert 24h/24"
     }
    ],
    "verificationStatus": "confirmed",
-   "confidenceLevel": "low",
-   "notes": [
-    "Garde publiée dans le planning hebdomadaire de la source."
-   ]
+   "confidenceLevel": "high",
+   "notes": []
   },
   {
    "id": "temara-rochdi",
@@ -1039,7 +1338,7 @@
      "sourceUrl": "https://www.guidepharmacies.ma/pharmacies-de-garde/ain-aouda/pharmacie-rochdi-dim.html",
      "listingUrl": "https://www.guidepharmacies.ma/pharmacies-de-garde/temara.html",
      "sourcePublishedAt": "2026-12-28",
-     "lastCheckedAt": "2027-01-02T02:36:15.441Z",
+     "lastCheckedAt": "2027-01-02T11:17:05.632Z",
      "historyMatch": {
       "start": "2027-01-02",
       "end": "2027-01-02",
@@ -1047,13 +1346,26 @@
      },
      "dutyType": "day",
      "dutyLabel": "El Massira (9h à 00h00)"
+    },
+    {
+     "sourceId": "annuaire-gratuit",
+     "sourceName": "annuaire-gratuit.ma",
+     "sourceUrl": "https://www.annuaire-gratuit.ma/pharmacies/pharmacie-rochdi-s237420.html",
+     "listingUrl": "https://www.annuaire-gratuit.ma/pharmacie-garde-temara.html",
+     "sourcePublishedAt": "2027-01-02",
+     "lastCheckedAt": "2027-01-02T11:17:05.632Z",
+     "historyMatch": {
+      "start": "2027-01-02",
+      "end": "2027-01-03",
+      "label": "Garde Jour"
+     },
+     "dutyType": null,
+     "dutyLabel": null
     }
    ],
    "verificationStatus": "confirmed",
-   "confidenceLevel": "low",
-   "notes": [
-    "Garde publiée dans le planning hebdomadaire de la source."
-   ]
+   "confidenceLevel": "high",
+   "notes": []
   },
   {
    "id": "temara-sables-or",
@@ -1078,7 +1390,7 @@
      "sourceUrl": "https://www.guidepharmacies.ma/pharmacies-de-garde/ain-aouda/pharmacie-sables-dor-sam.html",
      "listingUrl": "https://www.guidepharmacies.ma/pharmacies-de-garde/temara.html",
      "sourcePublishedAt": "2026-12-28",
-     "lastCheckedAt": "2027-01-02T02:36:15.441Z",
+     "lastCheckedAt": "2027-01-02T11:17:05.632Z",
      "historyMatch": {
       "start": "2027-01-02",
       "end": "2027-01-02",
@@ -1086,13 +1398,26 @@
      },
      "dutyType": "day",
      "dutyLabel": "Harhoura (9h à 00h00)"
+    },
+    {
+     "sourceId": "annuaire-gratuit",
+     "sourceName": "annuaire-gratuit.ma",
+     "sourceUrl": "https://www.annuaire-gratuit.ma/pharmacies/pharmacie-sables-d-039-or-s253984.html",
+     "listingUrl": "https://www.annuaire-gratuit.ma/pharmacie-garde-temara.html",
+     "sourcePublishedAt": "2027-01-02",
+     "lastCheckedAt": "2027-01-02T11:17:05.632Z",
+     "historyMatch": {
+      "start": "2027-01-02",
+      "end": "2027-01-03",
+      "label": "Garde Jour"
+     },
+     "dutyType": null,
+     "dutyLabel": null
     }
    ],
    "verificationStatus": "confirmed",
-   "confidenceLevel": "low",
-   "notes": [
-    "Garde publiée dans le planning hebdomadaire de la source."
-   ]
+   "confidenceLevel": "high",
+   "notes": []
   }
  ]
 }
