@@ -1,8 +1,7 @@
 {
- "generatedAt": "2027-01-01T21:15:21.988Z",
- "todayMorocco": "2027-01-01",
+ "generatedAt": "2027-01-02T00:55:14.210Z",
+ "todayMorocco": "2027-01-02",
  "dates": [
-  "2026-11-02",
   "2026-11-03",
   "2026-11-04",
   "2026-11-05",
@@ -60,10 +59,10 @@
    "city": "rabat",
    "url": "https://www.annuaire-gratuit.ma/pharmacie-garde-rabat.html",
    "ok": false,
-   "pageDate": "2027-01-01",
+   "pageDate": "2027-01-02",
    "count": 0,
    "error": "Aucune pharmacie extraite : la structure de la page a peut-être changé.",
-   "checkedAt": "2027-01-01T21:15:21.988Z"
+   "checkedAt": "2027-01-02T00:55:14.210Z"
   },
   {
    "sourceId": "annuaire-gratuit",
@@ -71,10 +70,10 @@
    "city": "sale",
    "url": "https://www.annuaire-gratuit.ma/pharmacie-garde-sale.html",
    "ok": true,
-   "pageDate": "2027-01-01",
+   "pageDate": "2027-01-02",
    "count": 6,
    "error": null,
-   "checkedAt": "2027-01-01T21:15:21.988Z"
+   "checkedAt": "2027-01-02T00:55:14.210Z"
   },
   {
    "sourceId": "annuaire-gratuit",
@@ -82,76 +81,76 @@
    "city": "temara",
    "url": "https://www.annuaire-gratuit.ma/pharmacie-garde-temara.html",
    "ok": true,
-   "pageDate": "2027-01-01",
+   "pageDate": "2027-01-02",
    "count": 4,
    "error": null,
-   "checkedAt": "2027-01-01T21:15:21.988Z"
+   "checkedAt": "2027-01-02T00:55:14.210Z"
   },
   {
    "sourceId": "guidepharmacies",
    "sourceName": "guidepharmacies.ma",
    "city": "rabat",
    "url": "https://www.guidepharmacies.ma/pharmacies-de-garde/rabat.html",
-   "ok": true,
-   "pageDate": "2026-12-28",
-   "count": 28,
-   "error": null,
-   "checkedAt": "2027-01-01T21:15:21.988Z"
+   "ok": false,
+   "pageDate": null,
+   "count": 0,
+   "error": "Planning illisible : la structure de la page a peut-être changé.",
+   "checkedAt": "2027-01-02T00:55:14.210Z"
   },
   {
    "sourceId": "guidepharmacies",
    "sourceName": "guidepharmacies.ma",
    "city": "rabat",
    "url": "https://www.guidepharmacies.ma/pharmacies-de-garde/rabat.html?date=2027-01-04",
-   "ok": true,
-   "pageDate": "2027-01-04",
-   "count": 58,
-   "error": null,
-   "checkedAt": "2027-01-01T21:15:21.988Z"
+   "ok": false,
+   "pageDate": null,
+   "count": 0,
+   "error": "Planning illisible : la structure de la page a peut-être changé.",
+   "checkedAt": "2027-01-02T00:55:14.210Z"
   },
   {
    "sourceId": "guidepharmacies",
    "sourceName": "guidepharmacies.ma",
    "city": "sale",
    "url": "https://www.guidepharmacies.ma/pharmacies-de-garde/sale.html",
-   "ok": true,
-   "pageDate": "2026-12-28",
-   "count": 26,
-   "error": null,
-   "checkedAt": "2027-01-01T21:15:21.988Z"
+   "ok": false,
+   "pageDate": null,
+   "count": 0,
+   "error": "Planning illisible : la structure de la page a peut-être changé.",
+   "checkedAt": "2027-01-02T00:55:14.210Z"
   },
   {
    "sourceId": "guidepharmacies",
    "sourceName": "guidepharmacies.ma",
    "city": "sale",
    "url": "https://www.guidepharmacies.ma/pharmacies-de-garde/sale.html?date=2027-01-04",
-   "ok": true,
-   "pageDate": "2027-01-04",
-   "count": 65,
-   "error": null,
-   "checkedAt": "2027-01-01T21:15:21.988Z"
+   "ok": false,
+   "pageDate": null,
+   "count": 0,
+   "error": "Planning illisible : la structure de la page a peut-être changé.",
+   "checkedAt": "2027-01-02T00:55:14.210Z"
   },
   {
    "sourceId": "guidepharmacies",
    "sourceName": "guidepharmacies.ma",
    "city": "temara",
    "url": "https://www.guidepharmacies.ma/pharmacies-de-garde/temara.html",
-   "ok": true,
-   "pageDate": "2026-12-28",
-   "count": 22,
-   "error": null,
-   "checkedAt": "2027-01-01T21:15:21.988Z"
+   "ok": false,
+   "pageDate": null,
+   "count": 0,
+   "error": "Planning illisible : la structure de la page a peut-être changé.",
+   "checkedAt": "2027-01-02T00:55:14.210Z"
   },
   {
    "sourceId": "guidepharmacies",
    "sourceName": "guidepharmacies.ma",
    "city": "temara",
    "url": "https://www.guidepharmacies.ma/pharmacies-de-garde/temara.html?date=2027-01-04",
-   "ok": true,
-   "pageDate": "2027-01-04",
-   "count": 33,
-   "error": null,
-   "checkedAt": "2027-01-01T21:15:21.988Z"
+   "ok": false,
+   "pageDate": null,
+   "count": 0,
+   "error": "Planning illisible : la structure de la page a peut-être changé.",
+   "checkedAt": "2027-01-02T00:55:14.210Z"
   }
  ],
  "connectors": [
